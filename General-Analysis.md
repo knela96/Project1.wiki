@@ -3,7 +3,7 @@
 
 _X-Multiply game flyer_
 
-**Genre**
+## Genre
 
 X-Multiply is a side-scrolling shooter or scrolling shoot 'em up, a genre which started with Spacewar!, one of the earliest computer games, developed in 1962 and eventually released in amusement arcades in the early 1970s. This genre normally involves controlling a spaceship, shooting projectiles to the enemies and dodging the many obstacles thrown by your opponents.
 
@@ -20,7 +20,7 @@ _Bullet Hell example, screenshot of DoDonPachi Resurrection_
 This kind of games had their peak of popularity during the 80s and 90s, but it started out with Space Invaders and Asteroids, hich popularized the genre during the 70s. During that time, X-Multiply was released,as well as other similar games like R-Type II, Dragon Breed, Air Duel, and Saigo No Nindou. the particularity of X-Multiply was the tentacles that you could control using your positioning and that they were your only defense mechanism, regarding the fact you only had one life.
 
 
-**History**
+## History
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/6c/Irem_Logo.png)
