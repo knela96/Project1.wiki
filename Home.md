@@ -7,8 +7,10 @@ The game centers around an unusual alien invasion against a colony planet in the
 X-Multiply Full Gameplay [link](https://www.youtube.com/watch?v=bDFKSX90Ogo&feature=youtu.be).
 
 ## Zinnamon Team
-<img src="https://github.com/knela96/Project1/blob/master/Zinnamon_Team.jpeg" width="75%">
+<img src="https://github.com/knela96/Project1/blob/master/Zinnamon_Team.jpeg" width="75%"/>
+
 <em>Eneko Gabaldón, Pol Cortés, Rafel Brau, Èric Canela, Ferran Barnés</em>
+
 - Management
   - Rafel Brau
 - Art & Design
