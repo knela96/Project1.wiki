@@ -7,7 +7,7 @@ The game centers around an unusual alien invasion against a colony planet in the
 X-Multiply Full Gameplay [link](https://www.youtube.com/watch?v=bDFKSX90Ogo&feature=youtu.be).
 
 ## Zinnamon Team
-<img src="https://github.com/knela96/Project1/blob/master/Zinnamon_Team.jpeg" width="50%">
+<img src="https://github.com/knela96/Project1/blob/master/Zinnamon_Team.jpeg" width="75%">
  
 - Management
   - Rafel Brau
