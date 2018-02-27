@@ -1,5 +1,5 @@
-<img src="https://flyers.arcade-museum.com/flyers_video/irem/12424801.jpg" width="50%"/>
-
+<img src="https://flyers.arcade-museum.com/flyers_video/irem/12424801.jpg" width="40%"/>
+<img src="https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg" width="40%"/>
 
 _X-Multiply game flyer_
 
