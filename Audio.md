@@ -8,6 +8,6 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 
 [SFX in WAV](https://github.com/knela96/Project1/tree/master/Audio%20Files/SFX%20in%20WAV)
 
-##Music
+## Music
 
-##Sound Effects
+## Sound Effects
