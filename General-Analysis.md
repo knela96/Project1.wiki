@@ -1,5 +1,5 @@
-![](https://flyers.arcade-museum.com/flyers_video/irem/12424801.jpg)
-![](https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg)
+<img src="https://flyers.arcade-museum.com/flyers_video/irem/12424801.jpg" width="50%"/>
+
 
 _X-Multiply game flyer_
 
@@ -17,13 +17,12 @@ _Spacewar! Gameplay_
 
 _Bullet Hell example, screenshot of DoDonPachi Resurrection_
 
-This kind of games had their peak of popularity during the 80s and 90s, but it started out with Space Invaders and Asteroids, hich popularized the genre during the 70s. During that time, X-Multiply was released,as well as other similar games like R-Type II, Dragon Breed, Air Duel, and Saigo No Nindou. the particularity of X-Multiply was the tentacles that you could control using your positioning and that they were your only defense mechanism, regarding the fact you only had one life.
+This kind of games had their peak of popularity during the 80s and 90s, but it started out with Space Invaders and Asteroids, which popularized the genre during the 70s. During that time, X-Multiply was released,as well as other similar games like R-Type II, Dragon Breed, Air Duel, and Saigo No Nindou. the particularity of X-Multiply was the tentacles that you could control using your positioning and that they were your only defense mechanism, regarding the fact you only had one life.
 
 
 ## History
 
-
-![](https://upload.wikimedia.org/wikipedia/commons/6/6c/Irem_Logo.png)
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Irem_Logo.png" width="50%"/>
 
 _Irem's company logo_
 
@@ -40,8 +39,12 @@ And a [Standard](https://www.arcade-museum.com/monitor.html#R) raster reslution.
 
 During the year 1998, Xing released a compilation of two games for PlayStation and Sega Saturn containing X-Multiply and Image Fight. It was released as art of Xing's "Arcade Gears" range exclusively in Japan. 
 
-![](https://s.pacn.ws/640/PA.17925.001.jpg?o3dxec)
-![](https://segaretro.org/images/thumb/a/a8/ImageFightXMultiply_Saturn_JP_Box_Front.jpg/900px-ImageFightXMultiply_Saturn_JP_Box_Front.jpg)
+
+<img src="https://s.pacn.ws/640/PA.17925.001.jpg?o3dxec" width="40%"/>
+
+
+<img src="https://segaretro.org/images/thumb/a/a8/ImageFightXMultiply_Saturn_JP_Box_Front.jpg/900px-ImageFightXMultiply_Saturn_JP_Box_Front.jpg" width="40%"/>
+
 
 _Image Fight & X Multiply: Arcade Gears covers for PlayStation and Sega Saturn_
 
