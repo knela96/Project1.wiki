@@ -18,7 +18,7 @@ This is the screen of the first level.
 
 <img src="https://github.com/knela96/Project1/blob/master/UI%20Images/FirstLvl.png" width="40%">
 
-If the players defeats the level, will appear the previous screen and start the next level.
+If the players defeats the boss of the level, will appear the next screen and start the next level.
 
 <img src="https://github.com/knela96/Project1/blob/master/UI%20Images/Ending_LVL.png" width="40%">
 
