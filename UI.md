@@ -52,4 +52,4 @@ And at the central part, appears the Top Score of the Ranking.
 
 ## Spritesheet of all UI elements
 
-All UI Images can be found [here](https://github.com/knela96/Project1/UI_Images)
+All UI Images can be found [here](https://github.com/knela96/Project1/tree/master/UI/Sprites)
