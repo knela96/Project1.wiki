@@ -15,7 +15,7 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 **X-Multiply (Title)**
 **0:15** This is the main music of X_Multiply, is heard at the title.
 
-
+<img src="https://github.com/knela96/Project1/blob/master/UI/Images/1Player.png" width="40%">
 	
 **Credit**
 **0:01** This music does not have a specific moment, as it plays when you enter a coin.
