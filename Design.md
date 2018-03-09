@@ -20,25 +20,25 @@ A special feature of this game is the use of the tentacles as you only proctecti
 
 When it comes to doing damage, you have different ways of doing so. One way of doing damage and the most basic one is the default projectile of your ship, which doesn't deal much damage.
 
-![Alt Text](https://i.imgur.com/ipI6VVn.gif)
+<img src="https://i.imgur.com/ipI6VVn.gif" height="200px" />
 
 The next ways of doing damage are available once you get power-ups:
 
 * The first one are the tentacles which deal double the amount of damage of the normal projectiles per tic if the ends of the tentacles are touching an enemy, and you deal one tic of damage every 0.1 seconds. Apart from the on-hit tic damage, the tentacles also shoot one projectile each. 
 
-![Alt Text](https://i.imgur.com/l5BQ5eB.gif)
+<img src="https://i.imgur.com/l5BQ5eB.gif" height="200px" />
 
 * The second one are the guided missiles, which appears once you grab another blue power-up while already having the tentacles. This makes your ship projectiles' become missiles that seek for the nearest enemy that gets close to the missile. 
 
-![Alt Text](https://i.imgur.com/ncOkjPL.gif)
+<img src="https://i.imgur.com/ncOkjPL.gif" height="200px" />
 
 * The third one are the lasers, which makes your projectiles turn into lasers, and if you already have lasers and pick up another laser power-up, the lasers upgrade.
- 
-![Alt Text](https://i.imgur.com/711MY0C.gif)  ![Alt Text](https://i.imgur.com/mOMoiWP.gif)
+
+<img src="https://i.imgur.com/711MY0C.gif" height="200px" />     <img src="https://i.imgur.com/mOMoiWP.gif" height="200px" /> 
 
 * The last form of damage coming from a power-up is the fire tentacles, which improve your tentacle on-hit damage and makes the projectiles that come out of the tentacles become dependant of the tentacles' angle. 
 
-![Alt Text](https://i.imgur.com/2QNRAta.gif)
+<img src="https://i.imgur.com/2QNRAta.gif" height="200px" />
 
 _Have in mind that if you already have a power-up and grab a different one, the projectiles will change, and not upgrade._
 
