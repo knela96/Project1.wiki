@@ -16,7 +16,7 @@ We couldn't find detailed information about the concept art of this game. Despit
 <img src="http://ghostarca.de/wp-content/uploads/2016/06/xm-5.jpg"/>
 <img src="https://gamefaqs.akamaized.net/box/6/1/9/31619_back.jpg" width="40%"/>
 <img src="http://ghostarca.de/wp-content/uploads/2016/06/IMG_7116.jpg" width="40%"/>
-
+<img src="http://star.walagata.com/w/slycherrychunks/6b_1_b.jpg" width="40%"/>
 ------------
 
 # Sprites
