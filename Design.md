@@ -5,7 +5,6 @@
 - [Analysis of each level](#analysis-of-each-level)
 
 - [Gameplay](#gameplay)
-  - [Controls](#controls)
 
 # Narrative structure
 
