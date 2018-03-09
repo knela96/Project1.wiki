@@ -1,3 +1,11 @@
+## Go to the following sections:
+
+- [Music and Audio](#music-and-audio)
+
+- [Music](#music)
+
+- [Sound Effects](#sound-effects)
+
 ## Music and Audio
 
 In the following link you can find the folder with all the music tracks, voices and effect sounds in wav format and ogg format.
