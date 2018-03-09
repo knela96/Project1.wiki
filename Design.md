@@ -30,7 +30,7 @@ The next ways of doing damage are available once you get power-ups:
 
 * The second one are the guided missiles, which appears once you grab another blue power-up while already having the tentacles. This makes your ship projectiles' become missiles that seek for the nearest enemy that gets close to the missile. 
 
-<img src="https://i.imgur.com/ncOkjPL.gif" height="200px" />
+<img src="https://i.imgur.com/rkXsFTA.gif" height="200px" />
 
 * The third one are the lasers, which makes your projectiles turn into lasers, and if you already have lasers and pick up another laser power-up, the lasers upgrade.
 
