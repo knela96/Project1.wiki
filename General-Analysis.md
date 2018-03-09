@@ -1,3 +1,11 @@
+## Go to the following sections:
+- [Genre](#genre)
+
+- [History](#history)
+
+##
+
+
 <img src="https://flyers.arcade-museum.com/flyers_video/irem/12424801.jpg" width="40%"/>
 <img src="https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg" width="40%"/>
 
