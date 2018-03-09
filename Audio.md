@@ -99,140 +99,73 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 
 ## Sound Effects
 
-
-..		
-xmultipl-044.wav
-	
-xmultipl-045.wav
-	
-xmultipl-047.wav	
-
-xmultipl-048.wav	
-
-xmultipl-049.wav	
-
-xmultipl-050.wav	
-
-xmultipl-051.wav	
-
-xmultipl-052.wav	
-
-xmultipl-053.wav	
-
-xmultipl-055.wav	
-
-xmultipl-056.wav	
-
-xmultipl-057.wav	
-
-xmultipl-058.wav	
-
-xmultipl-059.wav	
-
-xmultipl-060.wav	
-
-xmultipl-061.wav	
-
-xmultipl-062.wav	
-
-xmultipl-064.wav	
-
-xmultipl-065.wav	
-
-xmultipl-066.wav	
-
-xmultipl-067.wav	
-
-xmultipl-068.wav	
-
-xmultipl-069.wav	
-
-xmultipl-070.wav	
-
-xmultipl-071.wav	
-
-xmultipl-072.wav	
-
-xmultipl-073.wav	
-
-xmultipl-074.wav	
-
-xmultipl-075.wav	
-
-xmultipl-076.wav	
-
-xmultipl-077.wav	
-
-xmultipl-078.wav	
-
-xmultipl-079.wav	
-
-xmultipl-080.wav	
-
-xmultipl-081.wav	
-
-xmultipl-082.wav	
-
-xmultipl-083.wav	
-
-xmultipl-084.wav	
-
-xmultipl-085.wav	
-
-xmultipl-087.wav	
-
-xmultipl-088.wav	
-
-xmultipl-089.wav	
-
-xmultipl-090.wav	
-
-xmultipl-091.wav	
-
-xmultipl-092.wav	
-
-xmultipl-093.wav	
-
-xmultipl-094.wav
-
-xmultipl-098.wav
-
-xmultipl-099.wav	
-
-xmultipl-100.wav	
-
-xmultipl-102.wav	
-
-xmultipl-104.wav	
-
-xmultipl-105.wav	
-
-xmultipl-106.wav	
-
-xmultipl-107.wav	
-
-xmultipl-108.wav	
-
-xmultipl-109.wav	
-
-xmultipl-112.wav	
-
-xmultipl-113.wav	
-
-xmultipl-114.wav	
-
-xmultipl-115.wav	
-
-xmultipl-118.wav	
-
-xmultipl-119.wav	
-
-xmultipl-120.wav	
-
-xmultipl-121.wav	
-
-xmultipl-122.wav	
-
-xmultipl-123.wav	
-
-xmultipl-124.wav
+| SFX name  | Played when ... |
+| ------------- | ------------- |
+| xmultipl-044.wav | Life is lost |
+| xmultipl-045.wav  | -- |
+| xmultipl-047.wav  | -- |
+| xmultipl-048.wav  | Power-Up is picked up  |
+| xmultipl-049.wav  | 1-UP is picked up  |
+| xmultipl-050.wav  | S power-up i picked up  |
+| xmultipl-051.wav  | inverse S power-up is picked up  |
+| xmultipl-052.wav  | -- |
+| xmultipl-053.wav  | Ship is entering the first stage   |
+| xmultipl-055.wav  | Power-Up is dropped  |
+| xmultipl-056.wav  | Attack from 1st Boss explodes  |
+| xmultipl-057.wav  | 1st Boss attacks |
+| xmultipl-058.wav  | 7th Boss egg is getting in position  |
+| xmultipl-059.wav  | 7th Boss egg opens  |
+| xmultipl-060.wav  | 3rd Boss attacks |
+| xmultipl-061.wav  | Monster attack  |
+| xmultipl-062.wav  | 2nd Stage electric beam  |
+| xmultipl-064.wav  | 4th Boss attacks |
+| xmultipl-065.wav  | 4th Boss starts attacking |
+| xmultipl-066.wav  | 4th Boss head detaches |
+| xmultipl-067.wav  | 5th Boss attacks  |
+| xmultipl-068.wav  | 7th Boss attack with lasers  |
+| xmultipl-069.wav  | 7th Boss moves arm  |
+| xmultipl-070.wav  | 7th Boss attacks with projectiles  |
+| xmultipl-071.wav  | --  |
+| xmultipl-072.wav  | --  |
+| xmultipl-073.wav  | --  |
+| xmultipl-074.wav  | --  |
+| xmultipl-075.wav  | 7th stage laser beast movement  |
+| xmultipl-076.wav  | 7th stage laser beast  |
+| xmultipl-077.wav  | --  |
+| xmultipl-078.wav  | 2nd Boss attacks  |
+| xmultipl-079.wav  | 3rd stage Cyclops attack  |
+| xmultipl-080.wav  | 5th stage crystal is falling  |
+| xmultipl-081.wav  | 5th stage crystal sound  |
+| xmultipl-082.wav  | --  |
+| xmultipl-083.wav  | 4th stage Wall-Grab worm  |
+| xmultipl-084.wav  | --  |
+| xmultipl-085.wav  | --  |
+| xmultipl-087.wav  | Explosion sound 1  |
+| xmultipl-088.wav  | Explosion sound 2  |
+| xmultipl-089.wav  | Explosion sound 3  |
+| xmultipl-090.wav  | Explosion sound 4  |
+| xmultipl-091.wav  | Explosion sound 5  |
+| xmultipl-092.wav  | 1st Boss balls explode  |
+| xmultipl-093.wav  | --  |
+| xmultipl-094.wav  | Enemy death 1 |
+| xmultipl-098.wav  | Enemy death 2  |
+| xmultipl-099.wav  | Enemy death 3  |
+| xmultipl-100.wav  | Enemy death 4  |
+| xmultipl-102.wav  | Enemy death 5  |
+| xmultipl-104.wav  | Hit sound 1  |
+| xmultipl-105.wav  | Hit sound 2  |
+| xmultipl-106.wav  | Hit sound 3  |
+| xmultipl-107.wav  | Hit sound 4  |
+| xmultipl-108.wav  | 2nd stage fin movement  |
+| xmultipl-109.wav  | 5th stage spres attack  |
+| xmultipl-112.wav  | --  |
+| xmultipl-113.wav  | --  |
+| xmultipl-114.wav  | Ship attack (default) |
+| xmultipl-115.wav  | 7th stage last phase enemies attack  |
+| xmultipl-118.wav  | Ship attack (bomb)  |
+| xmultipl-119.wav  | Ship attack (-)  |
+| xmultipl-120.wav  | Ship attack (upgraded laser)  |
+| xmultipl-121.wav  | Ship attack (laser) and letter input  |
+| xmultipl-122.wav  | Ship attack (blue laser circle)  |
+| xmultipl-123.wav  | Ship attack (triple shot)  |
+| xmultipl-124.wav  | Ship attack (missile)  |
