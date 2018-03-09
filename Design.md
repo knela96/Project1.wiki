@@ -55,4 +55,9 @@ _Have in mind that if you already have a power-up and grab a different one, the 
 
 Apart from the projectiles power ups, there are also different power-ups that go independently, and they are the bomb power-ups. These power-ups make you drop a bomb in free fall from you ship that deal a good amount of damage.
 
-**Controls**
+## Controls
+
+<img src="https://i.gyazo.com/fa6f76ba1dd2b7d4fbdf706dc2f403dd.jpg" width="75%"/>
+
+_Game flyer which explains the controls of the game_
+
