@@ -1,18 +1,20 @@
 # Art style
 
-XMultiply art is based on its theme, a microscopic spaceship fighting aliens inside a human body, so it has got a futuristic style combined with a color palette dark and opresive to make it feel like the "horror shooting game" it was designed to be. Despite that, there is no sense of flying inside the organs of a human body.
+XMultiply art is based on its theme, a microscopic spaceship fighting aliens inside a human body, so it has got a futuristic style combined with a dark and oppresive color palette to make it feel like the "horror shooting game" it was designed to be. Despite that, there is no sense of flying inside the organs of a human body.
 
 ## Concept art
 
-We couldn't find detailed information about the concept art of this game. Despite that we have done a little compilation of images related with it.
+We couldn't find detailed information about the concept art of this game. Despite that we have done a little compilation of images related with it. In these images 
 
-![](http://ghostarca.de/wp-content/uploads/2016/06/xm-5.jpg)
-![](https://gamefaqs.akamaized.net/box/6/1/9/31619_back.jpg)
-![](http://ghostarca.de/wp-content/uploads/2016/06/IMG_7116.jpg)
+<img src="http://ghostarca.de/wp-content/uploads/2016/06/xm-5.jpg"/>
+<img src="https://gamefaqs.akamaized.net/box/6/1/9/31619_back.jpg" width="40%"/>
+<img src="http://ghostarca.de/wp-content/uploads/2016/06/IMG_7116.jpg" width="40%"/>
+
+------------
 
 # Sprites
 
-To get all the game sprites we used the MAME emulator and did a screenshot to attach the different sprites parts and converted them to .png format.
+To get all the game sprites we used the MAME emulator. With it, we used commands to get the palette of sprites, which were in differet colors and divided in sections, so we screnshotted everything we needed and take it to photoshop, were we united the parts and get every sprite together. Then we converted it to .png.
 You can see all the sprites here.
 
 # Art in levels
