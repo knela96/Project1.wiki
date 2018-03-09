@@ -1,3 +1,10 @@
+## Index
+[Concept Art](#concept-art)
+
+[Sprites](#sprites)
+
+[Art in Levels](#art-in-levels)
+
 # Art style
 
 XMultiply art is based on its theme, a microscopic spaceship fighting aliens inside a human body, so it has got a futuristic style combined with a dark and oppresive color palette to make it feel like the "horror shooting game" it was designed to be. Despite that, there is no sense of flying inside the organs of a human body.
