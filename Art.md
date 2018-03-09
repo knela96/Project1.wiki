@@ -1,9 +1,9 @@
-## Index
-[Concept Art](#concept-art)
+## Go to the following sections:
+- [Concept Art](#concept-art)
 
-[Sprites](#sprites)
+- [Sprites](#sprites)
 
-[Art in Levels](#art-in-levels)
+- [Art in Levels](#art-in-levels)
 
 # Art style
 
@@ -27,6 +27,22 @@ You can see all the sprites here.
 # Art in levels
 
 In this game we have 7 different levels, a title screen and the credits.
+
+## Go to the following stages:
+
+- [Stage One](#stage-one)
+
+- [Stage Two](#stage-two)
+
+- [Stage Three](#stage-three)
+
+- [Stage Four](#stage-four)
+
+- [Stage Five](#stage-five)
+
+- [Stage Six](#stage-six)
+
+- [Stage Seven](#stage-seven)
 
 ## Stage one
 
