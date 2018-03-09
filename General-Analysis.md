@@ -36,6 +36,8 @@ X-Multiply was first releasd in September of 1989, by the japanese company Irem,
 
 And a [Standard](https://www.arcade-museum.com/monitor.html#R) raster reslution.
 
+![](https://i.imgur.com/6W1gBxw.png)
+
 
 During the year 1998, Xing released a compilation of two games for PlayStation and Sega Saturn containing X-Multiply and Image Fight. It was released as art of Xing's "Arcade Gears" range exclusively in Japan. 
 
