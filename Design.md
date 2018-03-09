@@ -1,3 +1,12 @@
+## Go to the following sections:
+
+- [Narrative structure](#narrative-structure)
+
+- [Analysis of each level](#analysis-of-each-level)
+
+- [Gameplay](#gameplay)
+  - [Controls](#controls)
+
 # Narrative structure
 
 During the year 2249 a woman is infected by microscopic aliens, which have already invaded the whole planet. This woman has the queen of the aliens residing inside of her, and to fight her, the human scientists construct and deploy a microscopic ship to enter the woman's body and defeat the queen, this ship is the X-002.
