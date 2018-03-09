@@ -1,5 +1,5 @@
 ## Go to the following sections:
-- [Concept Art](#concept-art)
+- [Art Style](#art-style)
 
 - [Sprites](#sprites)
 
