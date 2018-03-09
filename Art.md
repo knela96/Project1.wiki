@@ -1,0 +1,51 @@
+# Art style
+
+XMultiply art is based on its theme, a microscopic spaceship fighting aliens inside a human body, so it has got a futuristic style combined with a color palette dark and opresive to make it feel like the "horror shooting game" it was designed to be. Despite that, there is no sense of flying inside the organs of a human body.
+
+## Concept art
+
+We couldn't find detailed information about the concept art of this game. Despite that we have done a little compilation of images related with it.
+![](http://ghostarca.de/wp-content/uploads/2016/06/xm-5.jpg)
+![](https://gamefaqs.akamaized.net/box/6/1/9/31619_back.jpg)
+![](http://ghostarca.de/wp-content/uploads/2016/06/IMG_7116.jpg)
+
+# Sprites
+
+To get all the game sprites we used the MAME emulator and did a screenshot to attach the different sprites parts and converted them to .png format.
+You can see all the sprites here.
+
+# Art in levels
+
+In this game we have 7 different levels, a title screen and the credits.
+
+## Stage one
+
+In the beginning of the level, you can see a machine droping out the spaceship. The level is divided in two parts separated by a "mini-boss" that blocks your way and you must defeat to go on. The map has a changing color background (blue-purple) and red and white "rocks" that define your path. Enemies are colored in a way that fits well with the backgroung. Finally, the boss of this stage is a dragon like creature that shots red bubbles that explode into blue-pink projectiles.
+
+## Stage two
+
+The second map is  a giant green and brown spaceship in a completely black space. Enemies appear arround the ship and are like parts of the bigest one. You have to destroy parts of the alien spaceship in order to get to its head, the second boss, that shoots lasers and charges towards you.
+
+## Stage three
+
+The third stage looks like a cave, with stalactites and stalagmites in its background. The walls of the cave are like volcanos (with eyes inserted on them) that let out projectiles and enemies. This map has also got different parts, this first one and a red raising terrain where the player have to defeat large snake enemies. The boss zone is a closed square where you fight four lizard heads that fire blue bouncing lasers.
+
+## Stage four
+
+The fourth stage has a totally black background and the terrain is defined by human spines and espheres that change colors between blue, green and red. This stage adds bouncing rocks that block your way and destroy you when hit. There are also enemies that are like columns and the player must destroy them by shooting in their central gem to pass through. The boss is a "cyborg" with a mechanich hand that shoots purple projectiles and separates its head in order to damage it.
+
+## Stage five
+
+The fifth stage has a blue background and the walls are bones and meat. In this level there are red eyes blocking the way. Sometimes, the eyes are holding purple crystals that block the player. There is another part that are just stalagmites that drip white drops that damages. The next part is a white lake that splashes when the drops fall. The boss is a snake make of bones that comes out the lake and fires projectiles with a tadpole shape.
+
+## Stage six
+
+The sixth stage background changes colors between red-green and blue-purple. The walls are like blue veins. The enemies are yellow flies, boxes that contains balls that look like brains. Then it comes a descending white terrain with skulls in it with enemies waves and moving platforms. When you arrive at the bottom of the level, you enter a "rooom" where the boss apears. It is like faced lungs that summons some little monsters that bounce arround and shoots red projectiles.
+
+## Stage seven
+
+The seventh stage background is formed by white, red and yellow bones, some of them with color spheres like in stage four.
+In this phase, you face waves of fast yellow enemies that cover the whole screen and blue bubbles that fires two projectiles. Then you enter a robotic like corridor where you receive a lot of power ups. Finally, you arrive the last boss fight, that is like the demon Baphomet with skulls orbiting it and holding a blue gem. When the goat dies, the blue gem divides into four balls that bounce really fast and shoot.
+
+
+
