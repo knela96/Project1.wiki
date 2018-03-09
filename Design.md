@@ -11,10 +11,7 @@
 During the year 2249 a woman is infected by microscopic aliens, which have already invaded the whole planet. This woman has the queen of the aliens residing inside of her, and to fight her, the human scientists construct and deploy a microscopic ship to enter the woman's body and defeat the queen, this ship is the X-002.
 While the ship is inside the woman, the mission is to defeat all the six bosses to get to the queen, and once you defeated her, you recieve this text:
 
-![](https://i.imgur.com/wdDxO6t.gif)
-
-<img src="https://i.imgur.com/wdDxO6t.gif" width="100px">
-
+<img src="https://i.imgur.com/wdDxO6t.gif" width="200px">
 
 # Analysis of each level
 
