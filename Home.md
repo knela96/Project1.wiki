@@ -20,3 +20,11 @@ X-Multiply Full Gameplay [link](https://www.youtube.com/watch?v=bDFKSX90Ogo&feat
   - Ferran Barnés
 - QA
   - Eneko Gabaldón
+
+# Index
+- [Home](https://github.com/knela96/Project1/wiki)
+- [Art](https://github.com/knela96/Project1/wiki/Art)
+- [Audio](https://github.com/knela96/Project1/wiki/Audio)
+- [Design](https://github.com/knela96/Project1/wiki/Design)
+- [General Analysis](https://github.com/knela96/Project1/wiki/General-Analysis)
+- [UI](https://github.com/knela96/Project1/wiki/UI)
