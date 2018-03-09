@@ -1,4 +1,9 @@
-## Menus
+## Go to the following secttion:
+- [Menus](#menus)
+
+- [HUD Analysis](#hud-analysis)
+
+# Menus
 When the game is loaded, it will appear an image of the title screen.
 
 <img src="https://github.com/knela96/Project1/blob/master/UI/Images/Menu.png" width="40%">
@@ -38,7 +43,7 @@ At the end will appear a countdown screen to continue playing, from 9 to 0 retur
 <img src="https://github.com/knela96/Project1/blob/master/UI/Images/Countdown.png" width="40%">
 
 
-## HUD Analysis
+# HUD Analysis
 
 <img src="https://github.com/knela96/Project1/blob/master/UI/Images/HUD.png" width="100%">
 
