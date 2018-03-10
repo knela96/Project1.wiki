@@ -67,7 +67,7 @@ The next ways of doing damage are available once you get power-ups:
 
 <img src="https://i.imgur.com/711MY0C.gif" height="200px" />     <img src="https://i.imgur.com/mOMoiWP.gif" height="200px" /> 
 
-* The last form of damage coming from a power-up is the shadow shells, which improve your tentacle on-hit damage and makes the projectiles that come out of the tentacles double and become dependant of the tentacles' angle, but restricted to 16 ways. If upgraded you on-hit damage becomes greate.
+* The last form of damage coming from a power-up is the shadow shells, which improve your tentacle on-hit damage and makes the projectiles that come out of the tentacles double and become dependant of the tentacles' angle, but restricted to 16 ways. If upgraded your on-hit damage becomes greater.
 
 <img src="https://i.imgur.com/peoOHFT.gif" height="200px" />  <img src="https://i.imgur.com/2QNRAta.gif" height="200px" /> 
 
@@ -84,7 +84,7 @@ Apart from the projectiles power ups, there is also a different power-ups that g
 | Content Cell  | Speed Up  | This power-up increases permanently your ship speed by x1.33 to a maximum of x2  | 1000  |
 | Content Cell  | Speed Down  | Tis power-up decreases permanently your ship speed by x-1.33 | 1000  |
 | Content Cell  | Bombs  | This gives you/upgrades bombs that do a parabola to the ground and deal 2 hit points each, you drop a bomb every 0.5 seconds  | 1000  |
-| Content Cell  | Power-up robot  | This is the robot that brings the power-ups, and once you kill it, th power-ups drop | 1000  |
+| Content Cell  | Power-up robot  | This is the robot that brings the power-ups, and once you kill it, the power-ups drop | 1000  |
 
 ## Controls
 
@@ -103,38 +103,158 @@ If you want to play the 2 players mode, it works alternatively. First te first p
 
 ### First Stage: Hostur
 
+The stage stops at 37 seconds to fight an enemy, when this dies the stage keeps moving untill the boss.
+
+* First power up: Speed Appears 8 seconds into the stage in the right border of the screen. 
+
+* Second power up: Bomb Appears 12 seconds into the stage in the right border of the screen.
+
+* Third power up: Blue Appears 13 seconds into the stage in the right border of the screen.
+
+* Fourth power up:. Red Appears 17 seconds into the stage in the right border of the screen.
+
+* Fifth powerup: Speed Appears 5 seconds after the first stop in the right border of the screen.
+
+* Sixth powerup: Blue Appears 23 seconds after the first stop in the right border of the screen.
+
+* Seventh powerup: Red Appears 41 seconds after the first stop in the right border of the screen.
+
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
+| Content Cell  | Anemona | Anemona like monster that is placed in the top or the bottom of the map and shoot projectiles in an arc  | 600  | 2  |
+| Content Cell  | Green shrimp  | This monster moves in a sinusoidal pattern and shoots projectiles  | 200  | 1  |
+| Content Cell  | Green armored  | This creature moves only on the floor and shoots projectils upwards in an arc  | 6000  | 6  |
+| Content Cell  | Mini-Boss Claws  | Headed monster that blocks the map, the tentacles don't receive damage and are only destroyed once the head dies. For this battle the stage stops moving.  | 0  | 13  |
+| Content Cell  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
+| Content Cell  | Hole-Monster  | Ball shaped monsters in the top or bottom of the map that shoot projectiles randomly  | 8000  | 6  |
+| Content Cell  | Flying mouth  | This monster only moves to the left part of the screen very fast  | 200  | 1  |
+| Content Cell  | Eye  | This eye stays still and shoots droplets to you  | 5000  | 9 |
+| Content Cell  | BOSS: Little balls  | Little red balls that emerge from the ground right before the boss emerges  | 100  | 1  |
+| Content Cell  | BOSS: Hostur  | Big monster appears and shoots red balls that explode into little projectiles  | 100000  | 120 |
 
 ### Second Stage: Rokusu
 
+The stage rotates around a creature, which you have to shoot at at certain points.
+
+* First powerup: Speed Appears 0 seconds into the stage in the right border of the screen. 
+
+* Second power up: Bomb Appears 10 seconds into the stage in the right border of the screen.
+
+* Third power up: Yellow Appears 20 seconds into the stage in the right border of the screen. 
+
+* Fourth power up: Speed Appears 60 seconds into the stage in the right border of the screen. 
+
+* Fifth powerup: Blue Appears 61 seconds into the stage in the right border of the screen.
+
+* Sixth powerup: Blue Appears 63 seconds into the stage in the right border of the screen.
+
+* Seventh powerup: Yellow Appears 64 seconds into the stage in the right border of the screen.
+
+
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
+| Content Cell  | Little Worm  | This worm emerges from the boss and starts walking towards you  | Content Cell  | Content Cell  |
+| Content Cell  | Top Fin  | Fins of the creature you are flying around  | 1000  | 21  |
+| Content Cell  | Face-like monster  | This face-like mosnter shoots at you and must be destroyed to passthe stage  | 1000  | 20  |
+| Content Cell  | Tail  | Tail of the creature which once destroyed, it falls off | 1000  | 30  |
+| Content Cell  | Bottom Fins  | Fins of the creature you are flying around | 2000  | 16  |
+| Content Cell  | Flying worm  | Creature shot by the bigger creature that goes in one direction  | 400  | 1  |
+| Content Cell  | BOSS: Rokusu's head  | Head of the creature that shoots lasers | 200000  | 80  |
 
 ### Third Stage: Zarikasu
 
+First power up: Blue Appears 8 seconds into the stage in the right border of the screen.
+
+Second powerup: Speed Appears 20 seconds into the stage in the right border of the screen.
+
+Third power up: Speed Appears 50 seconds into the stage in the right border of the screen.
+
+Fourth power up: Reverse Speed Appears 82 seconds into the stage in the right border of the screen.
+
+Fifth powerup: Speed Appears 89 seconds into the stage in the right border of the screen. 
+
+Sixth powerup: Red Appears 95 seconds into the stage in the right border of the screen.
+
+Seventh power up: Yellow  Appears 112 seconds into the stage in the right border of the screen.
+
+Eighth power up: 1up (Another life) Appears 130 seconds into the stage in the right border of the screen.
+
+Ninth power up: Speed Appears 138 seconds into the stage in the right border of the screen 
+
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Worm Spawner | It spawns worms that attack you  | 2000  | 12  |
+| Content Cell  | Worm  | Spwned by the worm spawner, this creature is vulnerable on the head, and hen it dies, his parts are dispersed rapidly  | 500/head&parts  | 6  |
+| Content Cell  | Blue sentines#2  | This enemy shoots at you  | 800  | 2  |
+| Content Cell  | Terrain Face  | This face shoots eyes that each try to attack you  | 8000/head 100/eye  | 14  |
+| Content Cell  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
+| Content Cell  | Large Worm  | Large worm that moves around in a circle and shoots little mouths up and down  | 80000  | 97  |
+| Content Cell  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
+| Content Cell  | BOSS: Zarikasu  | Four heads on the corners of the screen that shot lasers that bounce  | 50000/head | 20/head  |
+
 
 ### Forth Stage: Ghoums
 
+For this level the difficulty relays on the level being unaccessible if you don't kill the Terrain-Grabbers, and them having a pretty good amount of health and only having a weak spot.
+
+First power up: Red. Appears 6 seconds into the stage in the right border of the screen.
+
+Second power up:Bomb. Appears 10 seconds into the stage in the right border of the screen. 
+
+Third power up:Speed Appears 15 seconds into the stage in the right border of the screen. 
+
+Fourth power up: Speed .Appears 23 seconds into the stage in the right border of the screen. 
+
+Fifth powerup: Reverse Speed Appears 46 seconds into the stage in the right border of the screen.
+
+Sixth powerup: Reverse Speed Appears 54 seconds into the stage in the right border of the screen.
+
+Seventh powerup:Yellow. Appears 56 seconds into the stage in the right border of the screen. 
+
+Eighth power up: Blue. Appears 77 seconds into the stage in the right border of the screen.
+
+Ninth powerup: Speed. Appears 84 seconds into the stage in the right border of the screen. 
+
+Tenth powerup:Speed. Appears 86 seconds into the stage in the right border of the screen.
+
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Blue sentines#2  | This enemy shoots at you  | 800  | 2  |
+| Content Cell  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
+| Content Cell  | Moving terrain  | --  | --  | --  |
+| Content Cell  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
+| Content Cell  | Mouth  | Mouth over the terrain that shooots 2 projectiles  | 400  | 2  |
+| Content Cell  | Terrain-Grabber  | This enemy has the function of grabing the different parts of the map yo unite then and not letting you through, so you have to kill them in order to release the map and carry o. Its weak spot is the yellow ball  | 400  | 6  |
+| Content Cell  | BOSS: Ghoums  | This boss is pretty weak in comparison with the other ones, but it compensates because has only one weak spot, and it's the head that is beneath the mechanical arm  | 300000  | 40  |
 
 ### Fifth Stage: Hidra
 
+During this stage, the difficulty relays on how to evade the droplets that fall from the ceiling and are indestructible.
+
+First power up: Speed .Appears 1 seconds into the stage in the right border of the screen. 
+
+Second power up: Speed.Appears 23 seconds into the stage in the right border of the screen. 
+
+Third power up: Reverse Speed  Appears 34 seconds into the stage in the right border of the screen.
+
+Fourth power up:  Reverse Speed Appears 54 seconds into the stage in the right border of the screen.
+
+Fifth powerup: Speed Appears 64 seconds into the stage in the right border of the screen. (This one in particular goes up and down in the screen.)
+
+Sixth power up: Blue. Appears 74 seconds into the stage in the right border of the screen.
+
+Seventh power up: Red. Appears 98 seconds into the stage in the right border of the screen
+
+Eighth powerup: Yellow . Appears 118 seconds into the stage in the right border of the screen. 
+
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Red Balls | The red balls work as destructible terrain and if there are no ball touching the crystal the crystal will precipitate to the ground  | 100/ball  | 1 |
+| Content Cell  | Explosive plant  | Explosives plant that exploud after being 0.5  second in the screen shooting projectiles  | 1000  | 2  |
+| Content Cell  | Droplets  | Droplets that fall from the ceiling and if they fall into the “water” they explode into 6 projectiles.  | --  | --  |
+| Content Cell  | BOSS: Hidra  | Aquatic serpent monster that shot creatures (Weak point 2nd ball of the head). It moves from right to left.  | 500000  | 78  |
 
 ### Sixth Stage: Darya
 
