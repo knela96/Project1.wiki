@@ -44,9 +44,9 @@ I shall plague you forever.
 # Gameplay
 
 For the gameplay of this arcade scrolling shoot'em up, the main goal of this game is get through the seven levels and escape the body of the infected woman. To achieve this goal you have to pass seven levels and defeat a boss at the end of each level, each one more difficult than the last. At the end of the last boss, you exit the no longer infected body and your ship gets picked up.
-For each level you have to defeat as many enemies as possible, but it's not essentialy necessary, because your goal is to get to the end of the level, which is where you need to kill the boss in order to get to the next stage.
+For each level you have to defeat as many enemies as possible, but it's not essentialy necessary, because your goal is to get to the end of the level, where you need to kill the boss in order to get to the next stage.
 
-A special feature of this game is the use of the tentacles as you only proctection, because you can use them as your shield. They are invincible and block incoming projectiles, and because they follow te motion of the ship, they are indispensable to master and control.
+You die with one hit, but have multiple lifes. A special feature of this game is the use of the tentacles as you only proctection, because you can use them as your shield. They are invincible and block incoming projectiles, and because they follow te motion of the ship and you die really fast, they are indispensable to master and control.
 
 
 When it comes to doing damage, you have different ways of doing so. One way of doing damage and the most basic one is the default projectile of your ship, which doesn't deal much damage.
@@ -85,6 +85,7 @@ Apart from the projectiles power ups, there is also a different power-ups that g
 | Content Cell  | Speed Down  | Tis power-up decreases permanently your ship speed by x-1.33 | 1000  |
 | Content Cell  | Bombs  | This gives you/upgrades bombs that do a parabola to the ground and deal 2 hit points each, you drop a bomb every 0.5 seconds  | 1000  |
 | Content Cell  | Power-up robot  | This is the robot that brings the power-ups, and once you kill it, the power-ups drop | 1000  |
+| Content Cell  | 1-Up  | This gives one extra life | 1000  |
 
 ## Controls
 
@@ -105,19 +106,19 @@ If you want to play the 2 players mode, it works alternatively. First te first p
 
 The stage stops at 37 seconds to fight an enemy, when this dies the stage keeps moving untill the boss.
 
-* First power up: Speed Appears 8 seconds into the stage in the right border of the screen. 
+* First power up: (Speed) Appears 8 seconds into the stage in the right border of the screen. 
 
-* Second power up: Bomb Appears 12 seconds into the stage in the right border of the screen.
+* Second power up: (Bomb) Appears 12 seconds into the stage in the right border of the screen.
 
-* Third power up: Blue Appears 13 seconds into the stage in the right border of the screen.
+* Third power up: (Blue) Appears 13 seconds into the stage in the right border of the screen.
 
-* Fourth power up:. Red Appears 17 seconds into the stage in the right border of the screen.
+* Fourth power up: (Red) Appears 17 seconds into the stage in the right border of the screen.
 
-* Fifth powerup: Speed Appears 5 seconds after the first stop in the right border of the screen.
+* Fifth powerup: (Speed) Appears 5 seconds after the first stop in the right border of the screen.
 
-* Sixth powerup: Blue Appears 23 seconds after the first stop in the right border of the screen.
+* Sixth powerup: (Blue) Appears 23 seconds after the first stop in the right border of the screen.
 
-* Seventh powerup: Red Appears 41 seconds after the first stop in the right border of the screen.
+* Seventh powerup: (Red) Appears 41 seconds after the first stop in the right border of the screen.
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -137,19 +138,19 @@ The stage stops at 37 seconds to fight an enemy, when this dies the stage keeps 
 
 The stage rotates around a creature, which you have to shoot at at certain points.
 
-* First powerup: Speed Appears 0 seconds into the stage in the right border of the screen. 
+* First powerup: (Speed) Appears 0 seconds into the stage in the right border of the screen. 
 
-* Second power up: Bomb Appears 10 seconds into the stage in the right border of the screen.
+* Second power up: (Bomb) Appears 10 seconds into the stage in the right border of the screen.
 
-* Third power up: Yellow Appears 20 seconds into the stage in the right border of the screen. 
+* Third power up: (Yellow) Appears 20 seconds into the stage in the right border of the screen. 
 
-* Fourth power up: Speed Appears 60 seconds into the stage in the right border of the screen. 
+* Fourth power up: (Speed) Appears 60 seconds into the stage in the right border of the screen. 
 
-* Fifth powerup: Blue Appears 61 seconds into the stage in the right border of the screen.
+* Fifth powerup: (Blue) Appears 61 seconds into the stage in the right border of the screen.
 
-* Sixth powerup: Blue Appears 63 seconds into the stage in the right border of the screen.
+* Sixth powerup: (Blue) Appears 63 seconds into the stage in the right border of the screen.
 
-* Seventh powerup: Yellow Appears 64 seconds into the stage in the right border of the screen.
+* Seventh powerup: (Yellow) Appears 64 seconds into the stage in the right border of the screen.
 
 
 | Image | Name | Description | Score | Hit points |
@@ -165,23 +166,23 @@ The stage rotates around a creature, which you have to shoot at at certain point
 
 ### Third Stage: Zarikasu
 
-First power up: Blue Appears 8 seconds into the stage in the right border of the screen.
+First power up: (Blue) Appears 8 seconds into the stage in the right border of the screen.
 
-Second powerup: Speed Appears 20 seconds into the stage in the right border of the screen.
+Second powerup: (Speed) Appears 20 seconds into the stage in the right border of the screen.
 
-Third power up: Speed Appears 50 seconds into the stage in the right border of the screen.
+Third power up: (Speed) Appears 50 seconds into the stage in the right border of the screen.
 
-Fourth power up: Reverse Speed Appears 82 seconds into the stage in the right border of the screen.
+Fourth power up: (Reverse Speed) Appears 82 seconds into the stage in the right border of the screen.
 
-Fifth powerup: Speed Appears 89 seconds into the stage in the right border of the screen. 
+Fifth powerup: (Speed) Appears 89 seconds into the stage in the right border of the screen. 
 
-Sixth powerup: Red Appears 95 seconds into the stage in the right border of the screen.
+Sixth powerup: (Red Appears) 95 seconds into the stage in the right border of the screen.
 
-Seventh power up: Yellow  Appears 112 seconds into the stage in the right border of the screen.
+Seventh power up: (Yellow)  Appears 112 seconds into the stage in the right border of the screen.
 
-Eighth power up: 1up (Another life) Appears 130 seconds into the stage in the right border of the screen.
+Eighth power up: (1-UP) Appears 130 seconds into the stage in the right border of the screen.
 
-Ninth power up: Speed Appears 138 seconds into the stage in the right border of the screen 
+Ninth power up: (Speed) Appears 138 seconds into the stage in the right border of the screen 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -199,25 +200,25 @@ Ninth power up: Speed Appears 138 seconds into the stage in the right border of 
 
 For this level the difficulty relays on the level being unaccessible if you don't kill the Terrain-Grabbers, and them having a pretty good amount of health and only having a weak spot.
 
-First power up: Red. Appears 6 seconds into the stage in the right border of the screen.
+First power up: (Red) Appears 6 seconds into the stage in the right border of the screen.
 
-Second power up:Bomb. Appears 10 seconds into the stage in the right border of the screen. 
+Second power up: (Bomb) Appears 10 seconds into the stage in the right border of the screen. 
 
-Third power up:Speed Appears 15 seconds into the stage in the right border of the screen. 
+Third power up: (Speed) Appears 15 seconds into the stage in the right border of the screen. 
 
-Fourth power up: Speed .Appears 23 seconds into the stage in the right border of the screen. 
+Fourth power up: (Speed) Appears 23 seconds into the stage in the right border of the screen. 
 
-Fifth powerup: Reverse Speed Appears 46 seconds into the stage in the right border of the screen.
+Fifth powerup: (Reverse Speed) Appears 46 seconds into the stage in the right border of the screen.
 
-Sixth powerup: Reverse Speed Appears 54 seconds into the stage in the right border of the screen.
+Sixth powerup: (Reverse Speed) Appears 54 seconds into the stage in the right border of the screen.
 
-Seventh powerup:Yellow. Appears 56 seconds into the stage in the right border of the screen. 
+Seventh powerup: (Yellow) Appears 56 seconds into the stage in the right border of the screen. 
 
-Eighth power up: Blue. Appears 77 seconds into the stage in the right border of the screen.
+Eighth power up: (Blue) Appears 77 seconds into the stage in the right border of the screen.
 
-Ninth powerup: Speed. Appears 84 seconds into the stage in the right border of the screen. 
+Ninth powerup: (Speed) Appears 84 seconds into the stage in the right border of the screen. 
 
-Tenth powerup:Speed. Appears 86 seconds into the stage in the right border of the screen.
+Tenth powerup: (Speed) Appears 86 seconds into the stage in the right border of the screen.
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -233,21 +234,21 @@ Tenth powerup:Speed. Appears 86 seconds into the stage in the right border of th
 
 During this stage, the difficulty relays on how to evade the droplets that fall from the ceiling and are indestructible.
 
-First power up: Speed .Appears 1 seconds into the stage in the right border of the screen. 
+First power up: (Speed) Appears 1 seconds into the stage in the right border of the screen. 
 
-Second power up: Speed.Appears 23 seconds into the stage in the right border of the screen. 
+Second power up: (Speed) Appears 23 seconds into the stage in the right border of the screen. 
 
-Third power up: Reverse Speed  Appears 34 seconds into the stage in the right border of the screen.
+Third power up: (Reverse Speed)  Appears 34 seconds into the stage in the right border of the screen.
 
-Fourth power up:  Reverse Speed Appears 54 seconds into the stage in the right border of the screen.
+Fourth power up:  (Reverse Speed) Appears 54 seconds into the stage in the right border of the screen.
 
-Fifth powerup: Speed Appears 64 seconds into the stage in the right border of the screen. (This one in particular goes up and down in the screen.)
+Fifth powerup: (Speed) Appears 64 seconds into the stage in the right border of the screen. (This one in particular goes up and down in the screen.)
 
-Sixth power up: Blue. Appears 74 seconds into the stage in the right border of the screen.
+Sixth power up: (Blue) Appears 74 seconds into the stage in the right border of the screen.
 
-Seventh power up: Red. Appears 98 seconds into the stage in the right border of the screen
+Seventh power up: (Red) Appears 98 seconds into the stage in the right border of the screen
 
-Eighth powerup: Yellow . Appears 118 seconds into the stage in the right border of the screen. 
+Eighth powerup: (Yellow) Appears 118 seconds into the stage in the right border of the screen. 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -259,27 +260,29 @@ Eighth powerup: Yellow . Appears 118 seconds into the stage in the right border 
 
 ### Sixth Stage: Darya
 
-First power up: Speed Appears 6 seconds into the stage in the right border of the screen. 
+During this stage the difficult part is the labirinthic theme it has, as you have to kill the enemies tha emerge from the cluster and the enemies that are attached to te walls
 
-Second power up: Speed Appears 17 seconds into the stage in the right border of the screen. 
+First power up: (Speed) Appears 6 seconds into the stage in the right border of the screen. 
 
-Third power up: Blue Appears 24 seconds into the stage in the right border of the screen.
+Second power up: (Speed) Appears 17 seconds into the stage in the right border of the screen. 
 
-Fourth power up: Speed  Appears 40 seconds into the stage in the right border of the screen. (This falls from the roof and then walks on the floor)
+Third power up: (Blue) Appears 24 seconds into the stage in the right border of the screen.
 
-Fifth power up: Red Appears 50 seconds into the stage in the right border of the screen (Right to left)
+Fourth power up: (Speed)  Appears 40 seconds into the stage in the right border of the screen. (This falls from the roof and then walks on the floor)
 
-Sixth power up: 1up (it allows you to take another hit) Appears 66 seconds into the stage in the top of the screen.
+Fifth power up: (Red) Appears 50 seconds into the stage in the right border of the screen (Right to left)
 
-Seventh power up: Yellow Appears 70 seconds into the stage in the top of the screen. 
+Sixth power up: (1-UP) Appears 66 seconds into the stage in the top of the screen.
 
-Eighth power up: Blue Appears 70 seconds into the stage in the top of the screen.
+Seventh power up: (Yellow) Appears 70 seconds into the stage in the top of the screen. 
 
-Ninth power up: Speed Appears 70 seconds into the stage in the top of the screen. 
+Eighth power up: (Blue) Appears 70 seconds into the stage in the top of the screen.
 
-Tenth power up: Speed Appears 78 seconds into the stage in the right border of the screen. 
+Ninth power up: (Speed) Appears 70 seconds into the stage in the top of the screen. 
 
-Eleventh power up: Speed Appears 78 seconds into the stage in the bottom of the screen. 
+Tenth power up: (Speed) Appears 78 seconds into the stage in the right border of the screen. 
+
+Eleventh power up: (Speed) Appears 78 seconds into the stage in the bottom of the screen. 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -300,35 +303,35 @@ Eleventh power up: Speed Appears 78 seconds into the stage in the bottom of the 
 ### Seventh Stage: Bykhee
 
 
-First power up: Speed Appears 1 seconds into the stage in the right border of the screen. 
+First power up: (Speed) Appears 1 seconds into the stage in the right border of the screen. 
 
-Second power up: Speed Appears 8 seconds into the stage in the right border of the screen. 
+Second power up: (Speed) Appears 8 seconds into the stage in the right border of the screen. 
 
-Third power up: Speed  Appears 16 seconds into the stage in the right border of the screen.
+Third power up: (Speed)  Appears 16 seconds into the stage in the right border of the screen.
 
-Fourth power up: Bomb Appears 20 seconds into the stage in the right border of the screen. (This falls from the roof and then walks on the floor)
+Fourth power up: (Bomb) Appears 20 seconds into the stage in the right border of the screen. (This falls from the roof and then walks on the floor)
 
-Fifth power up: Yellow Appears 33 seconds into the stage in the right border of the screen (Right to left)
+Fifth power up: (Yellow) Appears 33 seconds into the stage in the right border of the screen (Right to left)
 
-Sixth power up: Bomb  Appears 38 seconds into the stage in the top of the screen.
+Sixth power up: (Bomb)  Appears 38 seconds into the stage in the top of the screen.
 
-Seventh power up: Blue Appears 72 seconds into the stage in the top of the screen. 
+Seventh power up: (Blue) Appears 72 seconds into the stage in the top of the screen. 
 
-Eighth / Ninth / Tenth power up: Blue / Yellow / Blue. Appears 94 seconds into the stage in the top of the screen.
+Eighth / Ninth / Tenth power up: (Blue / Yellow / Blue) Appears 94 seconds into the stage in the top of the screen.
 
-Eleventh power up: Speed Appears 102 seconds into the stage in the top of the screen. 
+Eleventh power up: (Speed) Appears 102 seconds into the stage in the top of the screen. 
 
-Twelfth / Thirteenth power up: Speed / Reverse Speed  .Appears 105 seconds into the stage in the right border of the screen. 
+Twelfth / Thirteenth power up: (Speed / Reverse Speed) Appears 105 seconds into the stage in the right border of the screen. 
 
 (Just before the final boss battle)
 
-Fourteenth power up: Yellow Appears 107 seconds into the stage in the bottom of the screen. 
+Fourteenth power up: (Yellow) Appears 107 seconds into the stage in the bottom of the screen. 
 
-Fifteenth / Sixteenth power up: Red / Speed Appears 108 seconds into the stage in the bottom of the screen. 
+Fifteenth / Sixteenth power up: (Red / Speed) Appears 108 seconds into the stage in the bottom of the screen. 
 
-Seventeenth to Twenty First power up: Red / Speed / Reverse Speed / Reverse Speed / Bomb Appears 109 seconds into the stage in the bottom of the screen. 
+Seventeenth to Twenty First power up: (Red / Speed / Reverse Speed / Reverse Speed / Bomb) Appears 109 seconds into the stage in the bottom of the screen. 
 
-Twenty Second to Twenty Fifth power up: Speed / Yellow / Reverse Speed / Speed Appears 107 seconds into the stage in the bottom of the screen. 
+Twenty Second to Twenty Fifth power up: (Speed / Yellow / Reverse Speed / Speed) Appears 107 seconds into the stage in the bottom of the screen. 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
