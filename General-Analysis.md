@@ -42,7 +42,7 @@ X-Multiply was first releasd in September of 1989, by the japanese company Irem,
 
 -Sound Chips : Yamaha YM2151 (@ 3.579545 Mhz), DAC.
 
-And a [Standard](https://www.arcade-museum.com/monitor.html#R) raster reslution.
+And a [Standard](https://www.arcade-museum.com/monitor.html#R) raster resolution.
 
 ![](https://i.imgur.com/6W1gBxw.png)
 
