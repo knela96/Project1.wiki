@@ -89,7 +89,7 @@ Apart from the projectiles power ups, there is also a different power-ups that g
 
 ## Controls
 
-<img src="https://i.gyazo.com/fa6f76ba1dd2b7d4fbdf706dc2f403dd.jpg" width="75%"/>
+<img src="https://i.gyazo.com/fa6f76ba1dd2b7d4fbdf706dc2f403dd.jpg" width="80%"/>
 
 _Game flyer which explains the controls of the game_
 
