@@ -24,9 +24,12 @@ We couldn't find the original concept art work, but with some research we have f
 ## Bosses
 If we take a look to the bosses of the game, we can see a relation with some monster of the mythology and animals:
 
+<img src="https://secure.i.telegraph.co.uk/multimedia/archive/03388/a-bronze-Baphomet-_3388320b.jpg" width=40% /><img src="https://images.discerningassets.com/image/upload/c_fit,h_1000,w_1000/c_fit,fl_relative,h_1.0,l_deco_watermark,o_40,w_1.0/v1484877111/Haster_the_Unspeakable_pxextx.jpg" width=40% />
+<img src="https://vignette.wikia.nocookie.net/powerlisting/images/d/da/Leviathan-2.jpg/revision/latest?cb=20131114203659" width=40% /><img src="http://img10.deviantart.net/d2f9/i/2014/068/f/a/concept_art_by_kakotomirai-d79mfxc.jpg" width=40% />
+
 | Boss  | Creature |
 | ------------- | ------------- |
-| <img src="https://ic.pics.livejournal.com/greygelgoog/8349194/260290/260290_original.png"/> | Seems that this boss is based on a monster of the cthulhu mythology named Hastor |
+| <img src="https://ic.pics.livejournal.com/greygelgoog/8349194/260290/260290_original.png"/> | Seems that this alien is based on a monster of the cthulhu mythology named Hastur |
 | <img src="http://www.snowy-day.net/grokyou/irem/xmultrokusu.gif" />  | This alien could be considered a version of a Behemot, considering that it has the form of a dragon  |
 | <img src="https://namufile.alphawiki.org/95a3cac7782972bec1e776b116a9e9158a8b3d75.png" /> | This alien has the face of a common turtle |
 | <img src="https://ic.pics.livejournal.com/greygelgoog/8349194/264005/264005_original.png" /> | We can't really know what this boss represents, but It seems that is a cyborg with a head of a spider |
