@@ -24,6 +24,19 @@ Also this game is based on a film of the year 1966 named _Fantastic Voyage_, whe
 
 <img src="http://static.tvtropes.org/pmwiki/pub/images/fantastic_voyage.jpg" width="40%"/><img src="http://medicalfuturist.com/wp-content/uploads/2016/10/Fantastic-Voyage.jpg" width="40%"/>
 
+## Bosses
+If we take a look to the bosses of the game, we can see a relation with some monster of the mythology and animals:
+
+| Boss  | Creature |
+| ------------- | ------------- |
+| <img src="https://ic.pics.livejournal.com/greygelgoog/8349194/260290/260290_original.png"/> | Seems that this boss is based on a monster of the cthulhu mythology named Hastor |
+| <img src="http://www.snowy-day.net/grokyou/irem/xmultrokusu.gif" />  | This alien could be considered a version of a Behemot, considering that it has the form of a dragon  |
+| <img src="https://namufile.alphawiki.org/95a3cac7782972bec1e776b116a9e9158a8b3d75.png" /> | This alien has the face of a common turtle |
+| <img src="https://ic.pics.livejournal.com/greygelgoog/8349194/264005/264005_original.png" /> | We can't really know what this boss represents, but It seems that is a cyborg with a head of a spider |
+| <img src="https://i.imgur.com/S7New0J.png" /> | This alien has the name of Hidra but it's form is more likely of a Leviathan |
+| <img src="https://i.imgur.com/sFTQp0T.png" /> | This alien has some interesting parts, first of all the head at the top and on the sides it has what it seems two lumps with eyes  |
+| <img src="https://ic.pics.livejournal.com/greygelgoog/8349194/268342/268342_original.png" /> | This alien represents the  _Baphomet_, an enigmatic figure with a horned goat's head |
+
 
 # Sprites
 
