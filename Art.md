@@ -13,13 +13,17 @@ XMultiply art is based on its theme, a microscopic spaceship fighting aliens ins
 
 ## Concept art
 
-We couldn't find detailed information about the concept art of this game. Despite that we have done a little compilation of images related with it. In these images 
+We couldn't find detailed information about the concept art of this game. Despite that, we have done a little compilation of images related with it. In these images:
 
 <img src="http://ghostarca.de/wp-content/uploads/2016/06/xm-5.jpg"/>
 <img src="https://gamefaqs.akamaized.net/box/6/1/9/31619_back.jpg" width="40%"/>
 <img src="http://ghostarca.de/wp-content/uploads/2016/06/IMG_7116.jpg" width="40%"/>
 <img src="http://star.walagata.com/w/slycherrychunks/6b_1_b.jpg" width="40%"/>
-------------
+
+Also this game is based on a film of the year 1966 named _Fantastic Voyage_, where a shrunked submarine travels throught the interior of a human body:
+
+<img src="http://static.tvtropes.org/pmwiki/pub/images/fantastic_voyage.jpg" width="40%"/><img src="http://medicalfuturist.com/wp-content/uploads/2016/10/Fantastic-Voyage.jpg" width="40%"/>
+
 
 # Sprites
 
