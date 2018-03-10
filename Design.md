@@ -187,7 +187,7 @@ Ninth power up: Speed Appears 138 seconds into the stage in the right border of 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Worm Spawner | It spawns worms that attack you  | 2000  | 12  |
 | Content Cell  | Worm  | Spwned by the worm spawner, this creature is vulnerable on the head, and hen it dies, his parts are dispersed rapidly  | 500/head&parts  | 6  |
-| Content Cell  | Blue sentines#2  | This enemy shoots at you  | 800  | 2  |
+| Content Cell  | Blue sentines#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
 | Content Cell  | Terrain Face  | This face shoots eyes that each try to attack you  | 8000/head 100/eye  | 14  |
 | Content Cell  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
 | Content Cell  | Large Worm  | Large worm that moves around in a circle and shoots little mouths up and down  | 80000  | 97  |
@@ -221,7 +221,7 @@ Tenth powerup:Speed. Appears 86 seconds into the stage in the right border of th
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Blue sentines#2  | This enemy shoots at you  | 800  | 2  |
+| Content Cell  | Blue sentines#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
 | Content Cell  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
 | Content Cell  | Moving terrain  | --  | --  | --  |
 | Content Cell  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
@@ -255,18 +255,89 @@ Eighth powerup: Yellow . Appears 118 seconds into the stage in the right border 
 | Content Cell  | Explosive plant  | Explosives plant that exploud after being 0.5  second in the screen shooting projectiles  | 1000  | 2  |
 | Content Cell  | Droplets  | Droplets that fall from the ceiling and if they fall into the “water” they explode into 6 projectiles.  | --  | --  |
 | Content Cell  | BOSS: Hidra  | Aquatic serpent monster that shot creatures (Weak point 2nd ball of the head). It moves from right to left.  | 500000  | 78  |
+| Content Cell | Creature shot by boss | This little creatures shots projectiles | 300 | 1 |
 
 ### Sixth Stage: Darya
 
+First power up: Speed Appears 6 seconds into the stage in the right border of the screen. 
+
+Second power up: Speed Appears 17 seconds into the stage in the right border of the screen. 
+
+Third power up: Blue Appears 24 seconds into the stage in the right border of the screen.
+
+Fourth power up: Speed  Appears 40 seconds into the stage in the right border of the screen. (This falls from the roof and then walks on the floor)
+
+Fifth power up: Red Appears 50 seconds into the stage in the right border of the screen (Right to left)
+
+Sixth power up: 1up (it allows you to take another hit) Appears 66 seconds into the stage in the top of the screen.
+
+Seventh power up: Yellow Appears 70 seconds into the stage in the top of the screen. 
+
+Eighth power up: Blue Appears 70 seconds into the stage in the top of the screen.
+
+Ninth power up: Speed Appears 70 seconds into the stage in the top of the screen. 
+
+Tenth power up: Speed Appears 78 seconds into the stage in the right border of the screen. 
+
+Eleventh power up: Speed Appears 78 seconds into the stage in the bottom of the screen. 
+
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Orange Bug  | Creature that stands in the terrain and when the player approaches makes a circumference pattern | 200  | 1  |
+| Content Cell  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
+| Content Cell  | Blue sentines#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| Content Cell  | Egg Cluster  |  Structure that works like terrain and contains many Pink Eggs | 8000  | 9  |
+| Content Cell  | Pink Egg  | Egg that moves slowly and if not destroyed a creature emerges from it and attacks the player  | 400  | 1  |
+| Content Cell  | Egg Creature  | Creature that emerges from the egg and attacks the player  | 400  | 1  |
+| Content Cell  | Green shrimp  | This monster moves in a sinusoidal pattern and shoots projectiles  | 200  | 1  |
+| Content Cell  | Moving Terrain  | --  | --  | --  |
+| Content Cell  | Orange Alien | Orange alien that is only vulnerable when its head is visible  | 800  | 8  |
+| Content Cell  | Alien Tenctacle  | Tentacle made of balls that blocks you path  | --  | --  |
+| Content Cell  | BOSS: Darya  | It shoots one projectile at a time from the side while other creatures attack you. Its weaknesses are the sides at first and then the center | 15000/horns 100000/whole boss  | 60/each side 336/center  |
+| Content Cell  | Boss Helper  | This little creature attacks you while you are killing the boss  | 2000  | 1  |
+
 
 ### Seventh Stage: Bykhee
 
+
+First power up: Speed Appears 1 seconds into the stage in the right border of the screen. 
+
+Second power up: Speed Appears 8 seconds into the stage in the right border of the screen. 
+
+Third power up: Speed  Appears 16 seconds into the stage in the right border of the screen.
+
+Fourth power up: Bomb Appears 20 seconds into the stage in the right border of the screen. (This falls from the roof and then walks on the floor)
+
+Fifth power up: Yellow Appears 33 seconds into the stage in the right border of the screen (Right to left)
+
+Sixth power up: Bomb  Appears 38 seconds into the stage in the top of the screen.
+
+Seventh power up: Blue Appears 72 seconds into the stage in the top of the screen. 
+
+Eighth / Ninth / Tenth power up: Blue / Yellow / Blue. Appears 94 seconds into the stage in the top of the screen.
+
+Eleventh power up: Speed Appears 102 seconds into the stage in the top of the screen. 
+
+Twelfth / Thirteenth power up: Speed / Reverse Speed  .Appears 105 seconds into the stage in the right border of the screen. 
+
+(Just before the final boss battle)
+
+Fourteenth power up: Yellow Appears 107 seconds into the stage in the bottom of the screen. 
+
+Fifteenth / Sixteenth power up: Red / Speed Appears 108 seconds into the stage in the bottom of the screen. 
+
+Seventeenth to Twenty First power up: Red / Speed / Reverse Speed / Reverse Speed / Bomb Appears 109 seconds into the stage in the bottom of the screen. 
+
+Twenty Second to Twenty Fifth power up: Speed / Yellow / Reverse Speed / Speed Appears 107 seconds into the stage in the bottom of the screen. 
+
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| Content Cell  | Flying mouth  | This monster only moves to the left part of the screen very fast  | 200  | 1  |
+| Content Cell  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
+| Content Cell  | Ceiling Mouth  | Mouth in the ceiling that shoots 2 projectiles  | 400  | 2  |
+| Content Cell  | Indestrucible Ball  | Indestructible ball that moves around the screen  | --  | --  |
+| Content Cell  | Big Cluster  |  Big creature that shoots auto-aimed projectiles from the back and can move the front tentacles that discover the weak point  | 10000  | 15  |
+| Content Cell  | BOSS: Bykhee 1st phase  | This final Boss shoots a laser from its head that stays for 2 seconds, and from the arms, they point at you every 1.5 second and shoot a projectile | 500000  | Content Cell  |
+| Content Cell  | BOSS: Bykhee 2nd phase  | The creatures that emerge from the egg rotate through the screen and shoot horizontal projectiles  | 100000/Creature  | Content Cell  |
 
