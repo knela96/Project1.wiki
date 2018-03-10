@@ -14,15 +14,11 @@ XMultiply art is based on its theme, a microscopic spaceship fighting aliens ins
 
 ## Concept art
 
-We couldn't find detailed information about the concept art of this game. Despite that, we have done a little compilation of images related with it. In these images:
+We couldn't find the original concept art work, but with some research we have found some flyers of the game and discovered that this game was based on a film named _Fantastic Voyage_, we have done a little compilation of images related with it:
 
 <img src="http://ghostarca.de/wp-content/uploads/2016/06/xm-5.jpg"/>
 <img src="https://gamefaqs.akamaized.net/box/6/1/9/31619_back.jpg" width="40%"/>
 <img src="http://ghostarca.de/wp-content/uploads/2016/06/IMG_7116.jpg" width="40%"/>
-<img src="http://star.walagata.com/w/slycherrychunks/6b_1_b.jpg" width="40%"/>
-
-Also this game is based on a film of the year 1966 named _Fantastic Voyage_, where a shrunked submarine travels throught the interior of a human body:
-
 <img src="http://static.tvtropes.org/pmwiki/pub/images/fantastic_voyage.jpg" width="40%"/><img src="http://medicalfuturist.com/wp-content/uploads/2016/10/Fantastic-Voyage.jpg" width="40%"/>
 
 ## Bosses
@@ -37,6 +33,7 @@ If we take a look to the bosses of the game, we can see a relation with some mon
 | <img src="https://i.imgur.com/S7New0J.png" /> | This alien has the name of Hidra but it's form is more likely of a Leviathan |
 | <img src="https://i.imgur.com/sFTQp0T.png" /> | This alien has some interesting parts, first of all the head at the top and on the sides it has what it seems two lumps with eyes  |
 | <img src="https://ic.pics.livejournal.com/greygelgoog/8349194/268342/268342_original.png" /> | This alien represents the  _Baphomet_, an enigmatic figure with a horned goat's head |
+
 
 
 # Sprites
