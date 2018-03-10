@@ -341,6 +341,6 @@ Twenty Second to Twenty Fifth power up: (Speed / Yellow / Reverse Speed / Speed)
 | Content Cell  | Ceiling Mouth  | Mouth in the ceiling that shoots 2 projectiles  | 400  | 2  |
 | Content Cell  | Indestrucible Ball  | Indestructible ball that moves around the screen  | --  | --  |
 | Content Cell  | Big Cluster  |  Big creature that shoots auto-aimed projectiles from the back and can move the front tentacles that discover the weak point  | 10000  | 15  |
-| Content Cell  | BOSS: Bykhee 1st phase  | This final Boss shoots a laser from its head that stays for 2 seconds, and from the arms, they point at you every 1.5 second and shoot a projectile | 500000  | Content Cell  |
+| Content Cell  | BOSS: Bykhee 1st phase  | This final Boss shoots a laser from its head that stays for 2 seconds, and from the arms, they point at you every 1.5 second and shoot a projectile | 500000  | 88  |
 | Content Cell  | BOSS: Bykhee 2nd phase  | The creatures that emerge from the egg rotate through the screen and shoot horizontal projectiles  | 100000/Creature  | Content Cell  |
 
