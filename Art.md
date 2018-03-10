@@ -2,6 +2,7 @@
 - [Art Style](#art-style)
 
   - [Concept Art](#concept-art)
+  - [Bosses](#bosses)
 
 - [Sprites](#sprites)
 
