@@ -95,7 +95,7 @@ _Game flyer which explains the controls of the game_
 
 The controls of this game are very simple in the arcade, you only got a joystick to move the ship around a button to shoot. The interesting part of this controls are the tentacles, which move according to how you move the ship, for example if you move forward, the tentacles will move backwards, ande viceversa.
 
-If you want to play the 2 players mode, it works alternatively. First te first player play sunti he dies and then the second one, and the scores are compared.
+If you want to play the 2 players mode, it works alternatively. First the first player plays until he dies and then the second one, and the scores are compared.
 
 
 # Analysis of each level
