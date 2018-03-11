@@ -1,18 +1,36 @@
+# Index
+- [Home](https://github.com/knela96/Project1/wiki)
+- [Art](https://github.com/knela96/Project1/wiki/Art)
+- [Audio](https://github.com/knela96/Project1/wiki/Audio)
+- [Design](https://github.com/knela96/Project1/wiki/Design)
+- [General Analysis](https://github.com/knela96/Project1/wiki/General-Analysis)
+- [UI](https://github.com/knela96/Project1/wiki/UI)
+
 ## Go to the following sections:
 - [Art Style](#art-style)
+  - [Concept Art](#concept-art)
+  - [Bosses](#bosses)
 
 - [Sprites](#sprites)
 
 - [Art in Levels](#art-in-levels)
+  - [Stage One](#stage-one)
+
+  - [Stage Two](#stage-two)
+
+  - [Stage Three](#stage-three)
+
+  - [Stage Four](#stage-four)
+
+  - [Stage Five](#stage-five)
+
+  - [Stage Six](#stage-six)
+
+  - [Stage Seven](#stage-seven)
 
 # Art style
 
 XMultiply art is based on its theme, a microscopic spaceship fighting aliens inside a human body, so it has got a futuristic style combined with a dark and oppresive color palette to make it feel like the "horror shooting game" it was designed to be. Despite that, there is no sense of flying inside the organs of a human body.
-
-## Go to the following sections:
-
-- [Concept Art](#concept-art)
-- [Bosses](#bosses)
 
 ## Concept art
 
@@ -38,32 +56,18 @@ If we take a look to the bosses of the game, we can see a relation with some mon
 | <img src="https://i.imgur.com/sFTQp0T.png" /> | This alien has some interesting parts, first of all the head at the top and on the sides it has what it seems two lumps with eyes  |
 | <img src="https://ic.pics.livejournal.com/greygelgoog/8349194/268342/268342_original.png" /> | This alien represents the  _Baphomet_, an enigmatic figure with a horned goat's head |
 
-
+[Return to the Index](#index)
 
 # Sprites
 
 To get all the game sprites we used the MAME emulator. With it, we used commands to get the palette of sprites, which were in differet colors and divided in sections, so we screnshotted everything we needed and take it to photoshop, were we united the parts and get every sprite together. Then we converted it to .png.
 You can see all the sprites [here](https://github.com/knela96/Project1/tree/master/Sprites).
 
+[Return to the Index](#index)
+
 # Art in levels
 
 In this game we have 7 different levels, a title screen and the credits.
-
-## Go to the following stages:
-
-- [Stage One](#stage-one)
-
-- [Stage Two](#stage-two)
-
-- [Stage Three](#stage-three)
-
-- [Stage Four](#stage-four)
-
-- [Stage Five](#stage-five)
-
-- [Stage Six](#stage-six)
-
-- [Stage Seven](#stage-seven)
 
 ## Stage one
 
@@ -94,5 +98,5 @@ The sixth stage background changes colors between red-green and blue-purple. The
 The seventh stage background is formed by white, red and yellow bones, some of them with color spheres like in stage four.
 In this phase, you face waves of fast yellow enemies that cover the whole screen and blue bubbles that fires two projectiles. Then you enter a robotic like corridor where you receive a lot of power ups. Finally, you arrive the last boss fight, that is like the demon Baphomet with skulls orbiting it and holding a blue gem. When the goat dies, the blue gem divides into four balls that bounce really fast and shoot.
 
-
+[Return to the Index](#index)
 
