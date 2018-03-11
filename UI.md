@@ -6,7 +6,7 @@
 - [General Analysis](https://github.com/knela96/Project1/wiki/General-Analysis)
 - [UI](https://github.com/knela96/Project1/wiki/UI)
 
-## Go to the following secttion:
+## Go to the following sections:
 - [Menus](#menus)
 
 - [HUD Analysis](#hud-analysis)
