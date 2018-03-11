@@ -1,9 +1,6 @@
 ## Go to the following sections:
 - [Art Style](#art-style)
 
-  - [Concept Art](#concept-art)
-  - [Bosses](#bosses)
-
 - [Sprites](#sprites)
 
 - [Art in Levels](#art-in-levels)
