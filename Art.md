@@ -43,7 +43,7 @@ If we take a look to the bosses of the game, we can see a relation with some mon
 # Sprites
 
 To get all the game sprites we used the MAME emulator. With it, we used commands to get the palette of sprites, which were in differet colors and divided in sections, so we screnshotted everything we needed and take it to photoshop, were we united the parts and get every sprite together. Then we converted it to .png.
-You can see all the sprites here.
+You can see all the sprites [here](https://github.com/knela96/Project1/tree/master/Sprites).
 
 # Art in levels
 
