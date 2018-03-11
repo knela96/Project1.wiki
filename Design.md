@@ -108,7 +108,7 @@ Go to the following level:
 
 - [Third Stage: Zarikasu](#third-stage-zarikasu)
 
-- [Fourth Stage: Ghoums](#fourth-stage-ghoums)
+- [Forth Stage: Ghoums](#forth-stage-ghoums)
 
 - [Fifth Stage: Hidra](#fifth-stage-hidra)
 
