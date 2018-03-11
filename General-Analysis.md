@@ -66,4 +66,21 @@ During the year 1998, Xing released a compilation of two games for PlayStation a
 
 _Image Fight & X Multiply: Arcade Gears covers for PlayStation and Sega Saturn_
 
+### External Links
+
+https://archive.org/details/arcade_xmultipl
+
+https://www.arcade-museum.com/game_detail.php?game_id=10495
+
+https://flyers.arcade-museum.com/?page=thumbs&db=videodb&id=1518
+
+http://www.mobygames.com/game/arcade/x-multiply
+
+https://www.arcade-history.com/?n=x-multiply&page=detail&id=3213
+
+https://segaretro.org/ImageFight_%26_XMultiply:_Arcade_Gears
+
+http://rtype.wikia.com/wiki/X-Multiply
+
+
 [Return to the Index](#index)
