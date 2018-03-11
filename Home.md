@@ -19,13 +19,18 @@ X-Multiply Full Gameplay [link](https://www.youtube.com/watch?v=bDFKSX90Ogo&feat
 
 - Management
   - Rafel Brau
+    - [Github](https://github.com/Rafefix)
 - Art & Design
   - Pol Cortés 
+    - [Github](https://github.com/PolCorTs)
 - Code
   - Èric Canela
+    - [Github](https://github.com/knela96)
   - Ferran Barnés
+    - [Github](https://github.com/FBarnes99)
 - QA
   - Eneko Gabaldón
+    - [Github](https://github.com/Enekogab
 
 # Index
 - [Home](https://github.com/knela96/Project1/wiki)
