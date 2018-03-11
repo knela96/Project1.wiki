@@ -144,7 +144,7 @@ The stage stops at 37 seconds to fight an enemy, when this dies the stage keeps 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/PiLMS3e.png" width="200" />  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
+| <img src="https://i.imgur.com/PiLMS3e.png" width="300" />  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
 | <img src="https://i.imgur.com/Cj9pwvz.png" width="200" />  | Anemona | Anemona like monster that is placed in the top or the bottom of the map and shoot projectiles in an arc  | 600  | 2  |
 | <img src="https://i.imgur.com/02p9rRf.png" width="200" />  | Green shrimp  | This monster moves in a sinusoidal pattern and shoots projectiles  | 200  | 1  |
 | <img src="https://i.imgur.com/TsTuBGY.png" width="200" />  | Green armored  | This creature moves only on the floor and shoots projectils upwards in an arc  | 6000  | 6  |
@@ -208,7 +208,7 @@ Ninth power up: (Speed) Appears 138 seconds into the stage in the right border o
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/NN4pc5q.png" width="200" />  | Worm Spawner | It spawns worms that attack you  | 2000  | 12  |
+| <img src="https://i.imgur.com/NN4pc5q.png" width="300" />  | Worm Spawner | It spawns worms that attack you  | 2000  | 12  |
 | <img src="https://i.imgur.com/v1FMDc5.png" width="200" />  | Worm  | Spwned by the worm spawner, this creature is vulnerable on the head, and hen it dies, his parts are dispersed rapidly  | 500/head&parts  | 6  |
 | <img src="https://i.imgur.com/PUHjjwG.png" width="200" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
 | <img src="https://i.imgur.com/w6t6Ocv.png" width="200" />  | Terrain Face  | This face shoots eyes that each try to attack you  | 8000/head 100/eye  | 14  |
@@ -244,7 +244,7 @@ Tenth powerup: (Speed) Appears 86 seconds into the stage in the right border of 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/6ztmU0e.png" width="200" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| <img src="https://i.imgur.com/6ztmU0e.png" width="400" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
 | <img src="https://i.imgur.com/tUHpV3v.png" width="200" />  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
 | <img src="https://i.imgur.com/I7ZX33r.png" width="200" />  | Moving terrain  | --  | --  | --  |
 | <img src="https://i.imgur.com/DFlm9rx.png" width="200" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
@@ -274,7 +274,7 @@ Eighth powerup: (Yellow) Appears 118 seconds into the stage in the right border 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/kkVRZnE.png" width="200" />  | Red Balls | The red balls work as destructible terrain and if there are no ball touching the crystal the crystal will precipitate to the ground  | 100/ball  | 1 |
+| <img src="https://i.imgur.com/kkVRZnE.png" width="300" />  | Red Balls | The red balls work as destructible terrain and if there are no ball touching the crystal the crystal will precipitate to the ground  | 100/ball  | 1 |
 | <img src="https://i.imgur.com/xMGIBWe.png" width="200" />  | Explosive plant  | Explosives plant that exploud after being 0.5  second in the screen shooting projectiles  | 1000  | 2  |
 | <img src="https://i.imgur.com/NKyUc2d.png" width="200" />  | Droplets  | Droplets that fall from the ceiling and if they fall into the “water” they explode into 6 projectiles.  | --  | --  |
 | <img src="https://i.imgur.com/mVSc9sz.png" width="200" />  | BOSS: Hidra  | Aquatic serpent monster that shot creatures (Weak point 2nd ball of the head). It moves from right to left.  | 500000  | 78  |
