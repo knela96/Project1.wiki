@@ -158,7 +158,7 @@ The stage stops at 37 seconds to fight an enemy, when this dies the stage keeps 
 | <img src="https://i.imgur.com/8vSijWP.png" width="200" />  | BOSS: Little balls  | Little red balls that emerge from the ground right before the boss emerges  | 100  | 1  |
 | <img src="https://i.imgur.com/WKeNUEg.png" width="200" />  | BOSS: Hostur  | Big monster appears and shoots red balls that explode into little projectiles  | 100000  | 120 |
 
-Check the colliosion layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage1/Tilemap/TileMap.png)
+Check the collision layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage1/Tilemap/TileMap.png)
 
 ### Second Stage: Rokusu
 
@@ -190,9 +190,11 @@ The stage rotates around a creature, which you have to shoot at at certain point
 | <img src="https://i.imgur.com/TwTyq0W.png" width="200" />  | Flying worm  | Creature shot by the bigger creature that goes in one direction  | 400  | 1  |
 | <img src="https://i.imgur.com/YeT0lIk.png" width="200" />  | BOSS: Rokusu's head  | Head of the creature that shoots lasers | 200000  | 80  |
 
-Check the colliosion layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage2/Tilemap/Tilemap.png)
+Check the collision layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage2/Tilemap/Tilemap.png)
 
 ### Third Stage: Zarikasu
+
+The difficult part of this level is the giant worm you encounter at the middle of the stage, which has a lot of health and is difficult to dodge.
 
 First power up: (Blue) Appears 8 seconds into the stage in the right border of the screen.
 
