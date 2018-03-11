@@ -319,7 +319,7 @@ Eleventh power up: (Speed) Appears 78 seconds into the stage in the bottom of th
 | <img src="https://i.imgur.com/2uqZ72t.png" width="200" />  | Orange Alien | Orange alien that is only vulnerable when its head is visible  | 800  | 8  |
 | <img src="https://i.imgur.com/7T5PUzx.png" width="200" />  | Alien Tenctacle  | Tentacle made of balls that blocks you path  | --  | --  |
 | <img src="https://i.imgur.com/hCyWcgQ.png" width="200" />  | BOSS: Darya  | It shoots one projectile at a time from the side while other creatures attack you. Its weaknesses are the sides at first and then the center | 15000/horns 100000/whole boss  | 60/each side 336/center  |
-| <img src="https://i.imgur.com/P4Og3z1.png" width="200" />  | Boss Helper  | This little creature attacks you while you are killing the boss  | 2000  | 1  |
+| <img src="https://i.imgur.com/P4Og3z1.png" width="200" />  | BOSS Helper  | This little creature attacks you while you are killing the boss  | 2000  | 1  |
 
 
 ### Seventh Stage: Bykhee
