@@ -274,7 +274,7 @@ Eighth powerup: (Yellow) Appears 118 seconds into the stage in the right border 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/ZqtcRgg.png" width="200" />  | Red Balls | The red balls work as destructible terrain and if there are no ball touching the crystal the crystal will precipitate to the ground  | 100/ball  | 1 |
+| <img src="https://i.imgur.com/ZqtcRgg.png" width="300" />  | Red Balls | The red balls work as destructible terrain and if there are no ball touching the crystal the crystal will precipitate to the ground  | 100/ball  | 1 |
 | <img src="https://i.imgur.com/xMGIBWe.png" width="200" />  | Explosive plant  | Explosives plant that exploud after being 0.5  second in the screen shooting projectiles  | 1000  | 2  |
 | <img src="https://i.imgur.com/NKyUc2d.png" width="200" />  | Droplets  | Droplets that fall from the ceiling and if they fall into the “water” they explode into 6 projectiles.  | --  | --  |
 | <img src="https://i.imgur.com/mVSc9sz.png" width="200" />  | BOSS: Hidra  | Aquatic serpent monster that shot creatures (Weak point 2nd ball of the head). It moves from right to left.  | 500000  | 78  |
