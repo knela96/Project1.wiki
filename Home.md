@@ -1,6 +1,6 @@
 ## Zinnamon Studio: X-Multiply
 
-<img src="https://github.com/knela96/Project1/blob/master/Asset%201.png" width="60%"/>
+<img src="https://github.com/knela96/Project1/blob/master/Screenshots/Asset%201.png" width="60%"/>
 
 _Zinnamon Studio Logo_
 
@@ -13,7 +13,7 @@ The game centers around an unusual alien invasion against a colony planet in the
 X-Multiply Full Gameplay [link](https://www.youtube.com/watch?v=bDFKSX90Ogo&feature=youtu.be).
 
 ## Zinnamon Team
-<img src="https://github.com/knela96/Project1/blob/master/Zinnamon_Team.jpeg" width="75%"/>
+<img src="https://github.com/knela96/Project1/blob/master/Screenshots/Zinnamon_Team.jpeg" width="75%"/>
 
 <em>Eneko Gabaldón, Pol Cortés, Rafel Brau, Èric Canela, Ferran Barnés</em>
 
