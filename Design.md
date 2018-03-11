@@ -1,3 +1,11 @@
+# Index
+- [Home](https://github.com/knela96/Project1/wiki)
+- [Art](https://github.com/knela96/Project1/wiki/Art)
+- [Audio](https://github.com/knela96/Project1/wiki/Audio)
+- [Design](https://github.com/knela96/Project1/wiki/Design)
+- [General Analysis](https://github.com/knela96/Project1/wiki/General-Analysis)
+- [UI](https://github.com/knela96/Project1/wiki/UI)
+
 ## Go to the following sections:
 
 - [Narrative structure](#narrative-structure)
@@ -5,6 +13,19 @@
 - [Gameplay](#gameplay)
 
 - [Analysis of each level](#analysis-of-each-level)
+  - [First Stage: Hostur](#first-stage-hostur)
+
+  - [Second Stage: Rokusu](#second-stage-rokusu)
+
+  - [Third Stage: Zarikasu](#third-stage-zarikasu)
+
+  - [Fourth Stage: Ghoums](#fourth-stage-ghoums)
+
+  - [Fifth Stage: Hidra](#fifth-stage-hidra)
+
+  - [Sixh Stage: Darya](#sixth-stage-darya)
+
+  - [Seventh Stage: Bykhee](#seventh-stage-bykhee)
 
 # Narrative structure
 
@@ -15,7 +36,6 @@ While the ship is inside the woman, the mission is to defeat all the six bosses 
 <img src="https://i.imgflip.com/26320a.gif" height="200px" />
 
 **Transcription:**
-
  
 You are brave!
 
@@ -40,6 +60,8 @@ I have power.
 Do you know what I am? 
 
 I shall plague you forever.
+
+[Return to the Index](#index)
 
 # Gameplay
 
@@ -87,6 +109,8 @@ Apart from the projectiles power ups, there is also a different power-ups that g
 | Content Cell  | Power-up robot  | This is the robot that brings the power-ups, and once you kill it, the power-ups drop | 1000  |
 | Content Cell  | 1-Up  | This gives one extra life | 1000  |
 
+[Return to the Index](#index)
+
 ## Controls
 
 <img src="https://i.gyazo.com/fa6f76ba1dd2b7d4fbdf706dc2f403dd.jpg" width="80%"/>
@@ -99,22 +123,6 @@ If you want to play the 2 players mode, it works alternatively. First the first 
 
 
 # Analysis of each level
-
-Go to the following level:
-
-- [First Stage: Hostur](#first-stage-hostur)
-
-- [Second Stage: Rokusu](#second-stage-rokusu)
-
-- [Third Stage: Zarikasu](#third-stage-zarikasu)
-
-- [Fourth Stage: Ghoums](#fourth-stage-ghoums)
-
-- [Fifth Stage: Hidra](#fifth-stage-hidra)
-
-- [Sixh Stage: Darya](#sixth-stage-darya)
-
-- [Seventh Stage: Bykhee](#seventh-stage-bykhee)
 
 ### First Stage: Hostur
 
@@ -357,4 +365,6 @@ Twenty Second to Twenty Fifth power up: (Speed / Yellow / Reverse Speed / Speed)
 | Content Cell  | Big Cluster  |  Big creature that shoots auto-aimed projectiles from the back and can move the front tentacles that discover the weak point  | 10000  | 15  |
 | Content Cell  | BOSS: Bykhee 1st phase  | This final Boss shoots a laser from its head that stays for 2 seconds, and from the arms, they point at you every 1.5 second and shoot a projectile | 500000  | 90  |
 | Content Cell  | BOSS: Bykhee 2nd phase  | The creatures that emerge from the egg rotate through the screen and shoot horizontal projectiles  | 100000/Creature  | 250/1st  300/2nd 325/3rd 350/4th |
+
+[Return to the Index](#index)
 
