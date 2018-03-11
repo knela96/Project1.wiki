@@ -3,6 +3,8 @@
 
 - [HUD Analysis](#hud-analysis)
 
+- [Sprite sheets of all UI elements](#sprite-sheets-of-all-ui-elements)
+
 # Menus
 When the game is loaded, it will appear an image of the title screen.
 
@@ -55,6 +57,6 @@ The right part is for Player 2, it has the same information as Player 1, number 
 
 And at the central part, appears the Top Score of the Ranking.
 
-## Spritesheet of all UI elements
+# Sprite sheets of all UI elements
 
 All UI Sprites can be found [here](https://github.com/knela96/Project1/tree/master/UI/Sprites)
