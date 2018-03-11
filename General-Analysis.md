@@ -1,10 +1,17 @@
+# Index
+- [Home](https://github.com/knela96/Project1/wiki)
+- [Art](https://github.com/knela96/Project1/wiki/Art)
+- [Audio](https://github.com/knela96/Project1/wiki/Audio)
+- [Design](https://github.com/knela96/Project1/wiki/Design)
+- [General Analysis](https://github.com/knela96/Project1/wiki/General-Analysis)
+- [UI](https://github.com/knela96/Project1/wiki/UI)
+
 ## Go to the following sections:
 - [Genre](#genre)
 
 - [History](#history)
 
 ##
-
 
 <img src="https://flyers.arcade-museum.com/flyers_video/irem/12424801.jpg" width="40%"/>
 <img src="https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg" width="40%"/>
@@ -27,6 +34,7 @@ _Bullet Hell example, screenshot of DoDonPachi Resurrection_
 
 This kind of games had their peak of popularity during the 80s and 90s, but it started out with Space Invaders and Asteroids, which popularized the genre during the 70s. During that time, X-Multiply was released,as well as other similar games like R-Type II, Dragon Breed, Air Duel, and Saigo No Nindou. the particularity of X-Multiply was the tentacles that you could control using your positioning and that they were your only defense mechanism, regarding the fact you only had one life.
 
+[Return to the Index](#index)
 
 ## History
 
@@ -58,4 +66,4 @@ During the year 1998, Xing released a compilation of two games for PlayStation a
 
 _Image Fight & X Multiply: Arcade Gears covers for PlayStation and Sega Saturn_
 
-
+[Return to the Index](#index)
