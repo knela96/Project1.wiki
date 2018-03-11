@@ -1,3 +1,11 @@
+# Index
+- [Home](https://github.com/knela96/Project1/wiki)
+- [Art](https://github.com/knela96/Project1/wiki/Art)
+- [Audio](https://github.com/knela96/Project1/wiki/Audio)
+- [Design](https://github.com/knela96/Project1/wiki/Design)
+- [General Analysis](https://github.com/knela96/Project1/wiki/General-Analysis)
+- [UI](https://github.com/knela96/Project1/wiki/UI)
+
 ## Go to the following sections:
 
 - [Music and Audio](#music-and-audio)
@@ -16,6 +24,8 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 
 [SFX in WAV](https://github.com/knela96/Project1/tree/master/Audio%20Files/SFX%20in%20WAV)
 
+[Return to the Index](#index)
+
 ## Music
 
 <img src="https://github.com/knela96/Project1/blob/master/Screenshots/Title.png" width="40%">
@@ -23,7 +33,7 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 **X-Multiply (Title)**
 **0:15** This is the main music of X_Multiply, is heard at the title.
 
-<img src="https://github.com/knela96/Project1/blob/master/UI/Images/1Player.png" width="40%">
+<img src="https://github.com/knela96/Project1/blob/master/Screenshots/1Player.png" width="40%">
 	
 **Credit**
 **0:01** This music does not have a specific moment, as it plays when you enter a coin.
@@ -105,6 +115,8 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 **Continue** 
 **0:11** This music plays at the ontinue screen.
 
+[Return to the Index](#index)
+
 ## Sound Effects
 
 | SFX name  | Played when ... |
@@ -177,3 +189,5 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 | xmultipl-122.wav  | Ship attack (blue laser circle)  |
 | xmultipl-123.wav  | Ship attack (triple shot)  |
 | xmultipl-124.wav  | Ship attack (missile)  |
+
+[Return to the Index](#index)
