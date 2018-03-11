@@ -244,7 +244,7 @@ Tenth powerup: (Speed) Appears 86 seconds into the stage in the right border of 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/6ztmU0e.png" width="300" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| <img src="https://i.imgur.com/6ztmU0e.png" width="400" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
 | <img src="https://i.imgur.com/tUHpV3v.png" width="200" />  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
 | <img src="https://i.imgur.com/I7ZX33r.png" width="200" />  | Moving terrain  | --  | --  | --  |
 | <img src="https://i.imgur.com/DFlm9rx.png" width="200" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
@@ -308,7 +308,7 @@ Eleventh power up: (Speed) Appears 78 seconds into the stage in the bottom of th
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/mZHYBRm.png" width="300" />  | Orange Bug  | Creature that stands in the terrain and when the player approaches makes a circumference pattern | 200  | 1  |
+| <img src="https://i.imgur.com/mZHYBRm.png" width="400" />  | Orange Bug  | Creature that stands in the terrain and when the player approaches makes a circumference pattern | 200  | 1  |
 | <img src="https://i.imgur.com/r2MnzCa.png" width="200" />  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
 | <img src="https://i.imgur.com/3118DDU.png" width="200" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
 | <img src="https://i.imgur.com/C0mGjXu.png" width="200" />  | Egg Cluster  |  Structure that works like terrain and contains many Pink Eggs | 8000  | 9  |
@@ -357,7 +357,7 @@ Twenty Second to Twenty Fifth power up: (Speed / Yellow / Reverse Speed / Speed)
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://i.imgur.com/MKjRzFK.png" width="300" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| <img src="https://i.imgur.com/MKjRzFK.png" width="400" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
 | <img src="https://i.imgur.com/OVwJHIo.png" width="200" />  | Flying mouth  | This monster only moves to the left part of the screen very fast  | 200  | 1  |
 | <img src="https://i.imgur.com/Ja635Lo.png" width="200" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
 | <img src="https://i.imgur.com/IghIxXj.png" width="200" />  | Ceiling Mouth  | Mouth in the ceiling that shoots 2 projectiles  | 400  | 2  |
