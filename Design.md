@@ -260,7 +260,7 @@ Eighth powerup: (Yellow) Appears 118 seconds into the stage in the right border 
 
 ### Sixth Stage: Darya
 
-During this stage the difficult part is the labirinthic theme it has, as you have to kill the enemies tha emerge from the cluster and the enemies that are attached to te walls
+During this stage the difficult part is the labirinthic theme it has, as you have to kill the enemies that emerge from the clusters and the enemies that are attached to te walls
 
 First power up: (Speed) Appears 6 seconds into the stage in the right border of the screen. 
 
