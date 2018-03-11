@@ -108,7 +108,7 @@ Go to the following level:
 
 - [Third Stage: Zarikasu](#third-stage-zarikasu)
 
-- [Forth Stage: Ghoums](#forth-stage-ghoums)
+- [Fourth Stage: Ghoums](#fourth-stage-ghoums)
 
 - [Fifth Stage: Hidra](#fifth-stage-hidra)
 
@@ -210,7 +210,7 @@ Ninth power up: (Speed) Appears 138 seconds into the stage in the right border o
 | Content Cell  | BOSS: Zarikasu  | Four heads on the corners of the screen that shot lasers that bounce  | 50000/head | 20/head  |
 
 
-### Forth Stage: Ghoums
+### Fourth Stage: Ghoums
 
 For this level the difficulty relays on the level being unaccessible if you don't kill the Terrain-Grabbers, and them having a pretty good amount of health and only having a weak spot.
 
