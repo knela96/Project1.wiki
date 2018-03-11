@@ -124,6 +124,8 @@ If you want to play the 2 players mode, it works alternatively. First the first 
 
 # Analysis of each level
 
+In this part you will find where the difficulty relays on each level or what makes it special, the power-ups encountered with the time they appear, the enemies of each stage, and a link to the collision layout of each level.
+
 ### First Stage: Hostur
 
 The stage stops at 37 seconds to fight an enemy, when this dies the stage keeps moving untill the boss.
@@ -156,6 +158,8 @@ The stage stops at 37 seconds to fight an enemy, when this dies the stage keeps 
 | <img src="https://i.imgur.com/8vSijWP.png" width="200" />  | BOSS: Little balls  | Little red balls that emerge from the ground right before the boss emerges  | 100  | 1  |
 | <img src="https://i.imgur.com/WKeNUEg.png" width="200" />  | BOSS: Hostur  | Big monster appears and shoots red balls that explode into little projectiles  | 100000  | 120 |
 
+Check the colliosion layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage1/Tilemap/TileMap.png)
+
 ### Second Stage: Rokusu
 
 The stage rotates around a creature, which you have to shoot at at certain points.
@@ -185,6 +189,8 @@ The stage rotates around a creature, which you have to shoot at at certain point
 | <img src="https://i.imgur.com/i9EXhxS.png" width="200" />  | Bottom Fins  | Fins of the creature you are flying around | 2000  | 16  |
 | <img src="https://i.imgur.com/TwTyq0W.png" width="200" />  | Flying worm  | Creature shot by the bigger creature that goes in one direction  | 400  | 1  |
 | <img src="https://i.imgur.com/YeT0lIk.png" width="200" />  | BOSS: Rokusu's head  | Head of the creature that shoots lasers | 200000  | 80  |
+
+Check the colliosion layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage2/Tilemap/Tilemap.png)
 
 ### Third Stage: Zarikasu
 
@@ -216,6 +222,8 @@ Ninth power up: (Speed) Appears 138 seconds into the stage in the right border o
 | <img src="https://i.imgur.com/7VwDri7.png" width="200" />  | Large Worm  | Large worm that moves around in a circle and shoots little mouths up and down  | 80000  | 97  |
 | <img src="https://i.imgur.com/F7CRnrR.png" width="200" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
 | <img src="https://i.imgur.com/P7HYBRS.png" width="200" />  | BOSS: Zarikasu  | Four heads on the corners of the screen that shot lasers that bounce  | 50000/head | 20/head  |
+
+Check the collision layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage3/Tilemap/Tilemap.png)
 
 
 ### Fourth Stage: Ghoums
@@ -252,6 +260,8 @@ Tenth powerup: (Speed) Appears 86 seconds into the stage in the right border of 
 | <img src="https://i.imgur.com/VNLWuHU.png" width="200" />  | Terrain-Grabber  | This enemy has the function of grabing the different parts of the map yo unite then and not letting you through, so you have to kill them in order to release the map and carry o. Its weak spot is the yellow ball  | 400  | 6  |
 | <img src="https://i.imgur.com/QzHzEmz.png" width="200" />  | BOSS: Ghoums  | This boss is pretty weak in comparison with the other ones, but it compensates because has only one weak spot, and it's the head that is beneath the mechanical arm  | 300000  | 40  |
 
+Check the collision layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage4/Tilemap/Tilemap.png)
+
 ### Fifth Stage: Hidra
 
 During this stage, the difficulty relays on how to evade the droplets that fall from the ceiling and are indestructible.
@@ -279,6 +289,8 @@ Eighth powerup: (Yellow) Appears 118 seconds into the stage in the right border 
 | <img src="https://i.imgur.com/NKyUc2d.png" width="200" />  | Droplets  | Droplets that fall from the ceiling and if they fall into the “water” they explode into 6 projectiles.  | --  | --  |
 | <img src="https://i.imgur.com/mVSc9sz.png" width="200" />  | BOSS: Hidra  | Aquatic serpent monster that shot creatures (Weak point 2nd ball of the head). It moves from right to left.  | 500000  | 78  |
 | <img src="https://i.imgur.com/X1ov14f.png" width="200" /> | Creature shot by boss | This little creatures shots projectiles | 300 | 1 |
+
+Check the collision layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage5/Tilemap/Tilemap.png)
 
 ### Sixth Stage: Darya
 
@@ -321,6 +333,7 @@ Eleventh power up: (Speed) Appears 78 seconds into the stage in the bottom of th
 | <img src="https://i.imgur.com/hCyWcgQ.png" width="200" />  | BOSS: Darya  | It shoots one projectile at a time from the side while other creatures attack you. Its weaknesses are the sides at first and then the center | 15000/horns 100000/whole boss  | 60/each side 336/center  |
 | <img src="https://i.imgur.com/P4Og3z1.png" width="200" />  | BOSS Helper  | This little creature attacks you while you are killing the boss  | 2000  | 1  |
 
+Check the collision layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage6/Tilemap/Tilemap.png)
 
 ### Seventh Stage: Bykhee
 
@@ -365,6 +378,9 @@ Twenty Second to Twenty Fifth power up: (Speed / Yellow / Reverse Speed / Speed)
 | <img src="https://i.imgur.com/hlLWAYy.png" width="200" />  | Big Cluster  |  Big creature that shoots auto-aimed projectiles from the back and can move the front tentacles that discover the weak point  | 10000  | 15  |
 | <img src="https://i.imgur.com/Bc1spa7.png" width="200" />  | BOSS: Bykhee 1st phase  | This final Boss shoots a laser from its head that stays for 2 seconds, and from the arms, they point at you every 1.5 second and shoot a projectile | 500000  | 90  |
 | <img src="https://i.imgur.com/5wH0X9F.png" width="200" />  | BOSS: Bykhee 2nd phase  | The creatures that emerge from the egg rotate through the screen and shoot horizontal projectiles  | 100000/Creature  | 250/1st  300/2nd 325/3rd 350/4th |
+
+Check the collision layout [here](https://github.com/knela96/Project1/blob/master/Sprites/Stage7/Tilemap/Tilemap.png)
+
 
 [Return to the Index](#index)
 
