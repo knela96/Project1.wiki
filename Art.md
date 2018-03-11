@@ -9,6 +9,11 @@
 
 XMultiply art is based on its theme, a microscopic spaceship fighting aliens inside a human body, so it has got a futuristic style combined with a dark and oppresive color palette to make it feel like the "horror shooting game" it was designed to be. Despite that, there is no sense of flying inside the organs of a human body.
 
+## Go to the following sections:
+
+- [Concept Art](#concept-art)
+- [Bosses](#bosses)
+
 ## Concept art
 
 We couldn't find the original concept art work, but with some research we have found some flyers of the game and discovered that this game was based on a film named _Fantastic Voyage_, we have done a little compilation of images related with it:
