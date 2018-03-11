@@ -33,7 +33,7 @@ During the year 2249 a woman is infected by microscopic aliens, which have alrea
 
 While the ship is inside the woman, the mission is to defeat all the six bosses to get to the queen, and once you defeated her, you recieve this text:
 
-<img src="https://i.imgflip.com/26320a.gif"height="200" />
+<img src="https://i.imgflip.com/26320a.gif" height="200" />
 
 **Transcription:**
  
@@ -73,25 +73,25 @@ You die with one hit, but have multiple lifes. A special feature of this game is
 
 When it comes to doing damage, you have different ways of doing so. One way of doing damage and the most basic one is the default projectile of your ship, which doesn't deal much damage.
 
-<img src="https://i.imgur.com/ipI6VVn.gif"height="200" />
+<img src="https://i.imgur.com/ipI6VVn.gif" height="200" />
 
 The next ways of doing damage are available once you get power-ups:
 
 * The first power-up you get always gives you tentacles, regardless of the color, and the tentacles deal double the amount of damage of the normal projectiles per tic if the ends of the tentacles are touching an enemy, and you deal one tic of damage every 0.1 seconds. Apart from the on-hit tic damage, the tentacles also shoot one projectile each. 
 
-<img src="https://i.imgur.com/l5BQ5eB.gif"height="200" />
+<img src="https://i.imgur.com/l5BQ5eB.gif" height="200" />
 
 * The blue one are the homing missiles. This makes your ship shoot 4 missiles every 1.5 seconds that seek for the nearest enemy that gets close to the missile. If you grab another blue power-up, this will upgrade to 6 missiles.
 
-<img src="https://i.imgur.com/rkXsFTA.gif"height="200" />  <img src="https://i.imgur.com/RAIIwgl.gif"height="200" />
+<img src="https://i.imgur.com/rkXsFTA.gif" height="200" />  <img src="https://i.imgur.com/RAIIwgl.gif" height="200" />
 
 * The red one are the lasers, which makes your projectiles turn into lasers, and if you already have lasers and pick up another laser power-up, the lasers upgrade.
 
-<img src="https://i.imgur.com/711MY0C.gif"height="200" />     <img src="https://i.imgur.com/mOMoiWP.gif"height="200" /> 
+<img src="https://i.imgur.com/711MY0C.gif" height="200" />     <img src="https://i.imgur.com/mOMoiWP.gif" height="200" /> 
 
 * The last form of damage coming from a power-up is the shadow shells, which improve your tentacle on-hit damage and makes the projectiles that come out of the tentacles double and become dependant of the tentacles' angle, but restricted to 16 ways. If upgraded your on-hit damage becomes greater.
 
-<img src="https://i.imgur.com/peoOHFT.gif"height="200" />  <img src="https://i.imgur.com/2QNRAta.gif"height="200" /> 
+<img src="https://i.imgur.com/peoOHFT.gif" height="200" />  <img src="https://i.imgur.com/2QNRAta.gif" height="200" /> 
 
 _Have in mind that if you already have a power-up and grab a different one, the projectiles will change to the upgraded version of the last power up grabbed._
 
