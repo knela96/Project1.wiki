@@ -30,7 +30,7 @@
 
 # Art style
 
-XMultiply art is based on its theme, a microscopic spaceship fighting aliens inside a human body, so it has got a futuristic style combined with a dark and oppresive color palette to make it feel like the "horror shooting game" it was designed to be. Despite that, there is no sense of flying inside the organs of a human body.
+XMultiply art is based on its theme, a microscopic spaceship fighting aliens inside a human body, so it has a futuristic style combined with a dark and oppresive color palette to make it feel like the "horror shooting game" it was designed to be. Despite that, there is no sense of flying inside the organs of a human body.
 
 ## Concept art
 
@@ -41,7 +41,7 @@ We couldn't find the original concept art work, but with some research we have f
 <img src="http://static.tvtropes.org/pmwiki/pub/images/fantastic_voyage.jpg" width="50%"/><img src="http://medicalfuturist.com/wp-content/uploads/2016/10/Fantastic-Voyage.jpg" width="50%"/>
 
 ## Bosses
-If we take a look to the bosses of the game, we can see a relation with some monster of the mythology:
+If we take a look to the bosses of the game, we can see a relation with some mythological monsters:
 
 <img src="https://secure.i.telegraph.co.uk/multimedia/archive/03388/a-bronze-Baphomet-_3388320b.jpg" width=50% /><img src="https://vignette.wikia.nocookie.net/powerlisting/images/d/da/Leviathan-2.jpg/revision/latest?cb=20131114203659" width="50%" />
 <img src="https://images.discerningassets.com/image/upload/c_fit,h_1000,w_1000/c_fit,fl_relative,h_1.0,l_deco_watermark,o_40,w_1.0/v1484877111/Haster_the_Unspeakable_pxextx.jpg" width="50%" /><img src="http://img10.deviantart.net/d2f9/i/2014/068/f/a/concept_art_by_kakotomirai-d79mfxc.jpg" width="50%" />
