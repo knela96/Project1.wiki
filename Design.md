@@ -33,7 +33,7 @@ During the year 2249 a woman is infected by microscopic aliens, which have alrea
 
 While the ship is inside the woman, the mission is to defeat all the six bosses to get to the queen, and once you defeated her, you recieve this text:
 
-<img src="https://i.imgflip.com/26320a.gif" height="200px" />
+<img src="https://i.imgflip.com/26320a.gif"height="200" />
 
 **Transcription:**
  
@@ -73,25 +73,25 @@ You die with one hit, but have multiple lifes. A special feature of this game is
 
 When it comes to doing damage, you have different ways of doing so. One way of doing damage and the most basic one is the default projectile of your ship, which doesn't deal much damage.
 
-<img src="https://i.imgur.com/ipI6VVn.gif" height="200px" />
+<img src="https://i.imgur.com/ipI6VVn.gif"height="200" />
 
 The next ways of doing damage are available once you get power-ups:
 
 * The first power-up you get always gives you tentacles, regardless of the color, and the tentacles deal double the amount of damage of the normal projectiles per tic if the ends of the tentacles are touching an enemy, and you deal one tic of damage every 0.1 seconds. Apart from the on-hit tic damage, the tentacles also shoot one projectile each. 
 
-<img src="https://i.imgur.com/l5BQ5eB.gif" height="200px" />
+<img src="https://i.imgur.com/l5BQ5eB.gif"height="200" />
 
 * The blue one are the homing missiles. This makes your ship shoot 4 missiles every 1.5 seconds that seek for the nearest enemy that gets close to the missile. If you grab another blue power-up, this will upgrade to 6 missiles.
 
-<img src="https://i.imgur.com/rkXsFTA.gif" height="200px" />  <img src="https://i.imgur.com/RAIIwgl.gif" height="200px" />
+<img src="https://i.imgur.com/rkXsFTA.gif"height="200" />  <img src="https://i.imgur.com/RAIIwgl.gif"height="200" />
 
 * The red one are the lasers, which makes your projectiles turn into lasers, and if you already have lasers and pick up another laser power-up, the lasers upgrade.
 
-<img src="https://i.imgur.com/711MY0C.gif" height="200px" />     <img src="https://i.imgur.com/mOMoiWP.gif" height="200px" /> 
+<img src="https://i.imgur.com/711MY0C.gif"height="200" />     <img src="https://i.imgur.com/mOMoiWP.gif"height="200" /> 
 
 * The last form of damage coming from a power-up is the shadow shells, which improve your tentacle on-hit damage and makes the projectiles that come out of the tentacles double and become dependant of the tentacles' angle, but restricted to 16 ways. If upgraded your on-hit damage becomes greater.
 
-<img src="https://i.imgur.com/peoOHFT.gif" height="200px" />  <img src="https://i.imgur.com/2QNRAta.gif" height="200px" /> 
+<img src="https://i.imgur.com/peoOHFT.gif"height="200" />  <img src="https://i.imgur.com/2QNRAta.gif"height="200" /> 
 
 _Have in mind that if you already have a power-up and grab a different one, the projectiles will change to the upgraded version of the last power up grabbed._
 
@@ -100,20 +100,20 @@ Apart from the projectiles power ups, there is also a different power-ups that g
 
 | Image | Name | Description | Score |
 | ------------- | ------------- | ------------- | ------------- |
-| <img src=" https://i.imgur.com/VvOxeYk.png "  width="200px" />  | Homing Missiles  | This gives you/upgrades homing missiles that deal 2 hit points each | 1000  |
-| <img src=" https://i.imgur.com/oRFqeP1.png "  width="200px" />  | Penetrating Lasers  | This gives you/upgrades lasers that deal 2 hit points each / 3 if upgraded  | 1000  |
-| <img src=" https://i.imgur.com/InDqcs2.png "  width="200px" />  | Shadow Shells  | This gives you shadow shells that deal 2 hit points each  | 1000  |
-| <img src=" https://i.imgur.com/oiK15CV.png "  width="200px" />  | Speed Up  | This power-up increases permanently your ship speed by x1.33  | 1000  |
-| <img src=" https://i.imgur.com/TT8adW5.png "  width="200px" />  | Reverse Down  | Tis power-up decreases permanently your ship speed by x-1.33 | 1000  |
-| <img src=" https://i.imgur.com/H29D7nj.png "  width="200px" />  | Bombs  | This gives you/upgrades bombs that do a parabola to the ground and deal 2 hit points each, you drop a bomb every 0.5 seconds  | 1000  |
-| <img src=" https://i.imgur.com/YvVSUuT.png "  width="200px" />  | Power-up robot  | This is the robot that brings the power-ups, and once you kill it, the power-ups drop | 1000  |
-| <img src=" https://i.imgur.com/GuPNJxp.png "  width="200px" />  | 1-Up  | This gives one extra life | 1000  |
+| <img src="https://i.imgur.com/VvOxeYk.png" width="200" />  | Homing Missiles  | This gives you/upgrades homing missiles that deal 2 hit points each | 1000  |
+| <img src="https://i.imgur.com/oRFqeP1.png" width="200" />  | Penetrating Lasers  | This gives you/upgrades lasers that deal 2 hit points each / 3 if upgraded  | 1000  |
+| <img src="https://i.imgur.com/InDqcs2.png" width="200" />  | Shadow Shells  | This gives you shadow shells that deal 2 hit points each  | 1000  |
+| <img src="https://i.imgur.com/oiK15CV.png" width="200" />  | Speed Up  | This power-up increases permanently your ship speed by x1.33  | 1000  |
+| <img src="https://i.imgur.com/TT8adW5.png" width="200" />  | Reverse Down  | Tis power-up decreases permanently your ship speed by x-1.33 | 1000  |
+| <img src="https://i.imgur.com/H29D7nj.png" width="200" />  | Bombs  | This gives you/upgrades bombs that do a parabola to the ground and deal 2 hit points each, you drop a bomb every 0.5 seconds  | 1000  |
+| <img src="https://i.imgur.com/YvVSUuT.png" width="200" />  | Power-up robot  | This is the robot that brings the power-ups, and once you kill it, the power-ups drop | 1000  |
+| <img src="https://i.imgur.com/GuPNJxp.png" width="200" />  | 1-Up  | This gives one extra life | 1000  |
 
 [Return to the Index](#index)
 
 ## Controls
 
-<img src="https://i.gyazo.com/fa6f76ba1dd2b7d4fbdf706dc2f403dd.jpg" width="80%"/>
+<img src="https://i.gyazo.com/fa6f76ba1dd2b7d4fbdf706dc2f403dd.jpg"width="80%" />
 
 _Game flyer which explains the controls of the game_
 
@@ -144,17 +144,17 @@ The stage stops at 37 seconds to fight an enemy, when this dies the stage keeps 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src=" https://i.imgur.com/PiLMS3e.png "  width="200px" />  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
-| <img src=" https://i.imgur.com/Cj9pwvz.png "  width="200px" />  | Anemona | Anemona like monster that is placed in the top or the bottom of the map and shoot projectiles in an arc  | 600  | 2  |
-| <img src=" https://i.imgur.com/02p9rRf.png "  width="200px" />  | Green shrimp  | This monster moves in a sinusoidal pattern and shoots projectiles  | 200  | 1  |
-| <img src=" https://i.imgur.com/TsTuBGY.png "  width="200px" />  | Green armored  | This creature moves only on the floor and shoots projectils upwards in an arc  | 6000  | 6  |
-| <img src=" https://i.imgur.com/EYsTPJF.png "  width="200px" />  | Mini-Boss Claws  | Headed monster that blocks the map, the tentacles don't receive damage and are only destroyed once the head dies. For this battle the stage stops moving.  | 0  | 13  |
-| <img src=" https://i.imgur.com/Lb0uTMz.png "  width="200px" />  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
-| <img src=" https://i.imgur.com/0p6pSgw.png "  width="200px" />  | Hole-Monster  | Ball shaped monsters in the top or bottom of the map that shoot projectiles randomly  | 8000  | 6  |
-| <img src=" https://i.imgur.com/SDQpF7t.png "  width="200px" />  | Flying mouth  | This monster only moves to the left part of the screen very fast  | 200  | 1  |
-| <img src=" https://i.imgur.com/4p4XTAF.png "  width="200px" />  | Eye  | This eye stays still and shoots droplets to you  | 5000  | 9 |
-| <img src=" https://i.imgur.com/8vSijWP.png "  width="200px" />  | BOSS: Little balls  | Little red balls that emerge from the ground right before the boss emerges  | 100  | 1  |
-| <img src=" https://i.imgur.com/WKeNUEg.png "  width="200px" />  | BOSS: Hostur  | Big monster appears and shoots red balls that explode into little projectiles  | 100000  | 120 |
+| <img src="https://i.imgur.com/PiLMS3e.png" width="200" />  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
+| <img src="https://i.imgur.com/Cj9pwvz.png" width="200" />  | Anemona | Anemona like monster that is placed in the top or the bottom of the map and shoot projectiles in an arc  | 600  | 2  |
+| <img src="https://i.imgur.com/02p9rRf.png" width="200" />  | Green shrimp  | This monster moves in a sinusoidal pattern and shoots projectiles  | 200  | 1  |
+| <img src="https://i.imgur.com/TsTuBGY.png" width="200" />  | Green armored  | This creature moves only on the floor and shoots projectils upwards in an arc  | 6000  | 6  |
+| <img src="https://i.imgur.com/EYsTPJF.png" width="200" />  | Mini-Boss Claws  | Headed monster that blocks the map, the tentacles don't receive damage and are only destroyed once the head dies. For this battle the stage stops moving.  | 0  | 13  |
+| <img src="https://i.imgur.com/Lb0uTMz.png" width="200" />  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
+| <img src="https://i.imgur.com/0p6pSgw.png" width="200" />  | Hole-Monster  | Ball shaped monsters in the top or bottom of the map that shoot projectiles randomly  | 8000  | 6  |
+| <img src="https://i.imgur.com/SDQpF7t.png" width="200" />  | Flying mouth  | This monster only moves to the left part of the screen very fast  | 200  | 1  |
+| <img src="https://i.imgur.com/4p4XTAF.png" width="200" />  | Eye  | This eye stays still and shoots droplets to you  | 5000  | 9 |
+| <img src="https://i.imgur.com/8vSijWP.png" width="200" />  | BOSS: Little balls  | Little red balls that emerge from the ground right before the boss emerges  | 100  | 1  |
+| <img src="https://i.imgur.com/WKeNUEg.png" width="200" />  | BOSS: Hostur  | Big monster appears and shoots red balls that explode into little projectiles  | 100000  | 120 |
 
 ### Second Stage: Rokusu
 
@@ -177,14 +177,14 @@ The stage rotates around a creature, which you have to shoot at at certain point
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src=" https://i.imgur.com/d3Uq0f4.png "  width="200px" /> | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
-| <img src=" https://i.imgur.com/KlDHMjB.png "  width="200px" />  | Little Worm  | This worm emerges from the boss and starts walking towards you  | <img src="  "  width="200px" />  | <img src="  "  width="200px" />  |
-| <img src=" https://i.imgur.com/AmC1Uxe.png "  width="200px" />  | Top Fin  | Fins of the creature you are flying around  | 1000  | 21  |
-| <img src=" https://i.imgur.com/i6QkpVW.png "  width="200px" />  | Face-like monster  | This face-like mosnter shoots at you and must be destroyed to pass the stage  | 1000  | 20  |
-| <img src=" https://i.imgur.com/sAWfqbM.png "  width="200px" />  | Tail  | Tail of the creature which once destroyed, it falls off | 1000  | 30  |
-| <img src=" https://i.imgur.com/i9EXhxS.png "  width="200px" />  | Bottom Fins  | Fins of the creature you are flying around | 2000  | 16  |
-| <img src=" https://i.imgur.com/TwTyq0W.png "  width="200px" />  | Flying worm  | Creature shot by the bigger creature that goes in one direction  | 400  | 1  |
-| <img src=" https://i.imgur.com/YeT0lIk.png "  width="200px" />  | BOSS: Rokusu's head  | Head of the creature that shoots lasers | 200000  | 80  |
+| <img src="https://i.imgur.com/d3Uq0f4.png" width="200" /> | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
+| <img src="https://i.imgur.com/KlDHMjB.png" width="200" />  | Little Worm  | This worm emerges from the boss and starts walking towards you  | <img src="" width="200" />  | <img src="" width="200" />  |
+| <img src="https://i.imgur.com/AmC1Uxe.png" width="200" />  | Top Fin  | Fins of the creature you are flying around  | 1000  | 21  |
+| <img src="https://i.imgur.com/i6QkpVW.png" width="200" />  | Face-like monster  | This face-like mosnter shoots at you and must be destroyed to pass the stage  | 1000  | 20  |
+| <img src="https://i.imgur.com/sAWfqbM.png" width="200" />  | Tail  | Tail of the creature which once destroyed, it falls off | 1000  | 30  |
+| <img src="https://i.imgur.com/i9EXhxS.png" width="200" />  | Bottom Fins  | Fins of the creature you are flying around | 2000  | 16  |
+| <img src="https://i.imgur.com/TwTyq0W.png" width="200" />  | Flying worm  | Creature shot by the bigger creature that goes in one direction  | 400  | 1  |
+| <img src="https://i.imgur.com/YeT0lIk.png" width="200" />  | BOSS: Rokusu's head  | Head of the creature that shoots lasers | 200000  | 80  |
 
 ### Third Stage: Zarikasu
 
@@ -208,14 +208,14 @@ Ninth power up: (Speed) Appears 138 seconds into the stage in the right border o
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src=" https://i.imgur.com/NN4pc5q.png "  width="200px" />  | Worm Spawner | It spawns worms that attack you  | 2000  | 12  |
-| <img src=" https://i.imgur.com/v1FMDc5.png "  width="200px" />  | Worm  | Spwned by the worm spawner, this creature is vulnerable on the head, and hen it dies, his parts are dispersed rapidly  | 500/head&parts  | 6  |
-| <img src=" https://i.imgur.com/PUHjjwG.png "  width="200px" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
-| <img src=" https://i.imgur.com/w6t6Ocv.png "  width="200px" />  | Terrain Face  | This face shoots eyes that each try to attack you  | 8000/head 100/eye  | 14  |
-| <img src=" https://i.imgur.com/ybRgRzH.png "  width="200px" />  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
-| <img src=" https://i.imgur.com/7VwDri7.png "  width="200px" />  | Large Worm  | Large worm that moves around in a circle and shoots little mouths up and down  | 80000  | 97  |
-| <img src=" https://i.imgur.com/F7CRnrR.png "  width="200px" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
-| <img src=" https://i.imgur.com/P7HYBRS.png "  width="200px" />  | BOSS: Zarikasu  | Four heads on the corners of the screen that shot lasers that bounce  | 50000/head | 20/head  |
+| <img src="https://i.imgur.com/NN4pc5q.png" width="200" />  | Worm Spawner | It spawns worms that attack you  | 2000  | 12  |
+| <img src="https://i.imgur.com/v1FMDc5.png" width="200" />  | Worm  | Spwned by the worm spawner, this creature is vulnerable on the head, and hen it dies, his parts are dispersed rapidly  | 500/head&parts  | 6  |
+| <img src="https://i.imgur.com/PUHjjwG.png" width="200" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| <img src="https://i.imgur.com/w6t6Ocv.png" width="200" />  | Terrain Face  | This face shoots eyes that each try to attack you  | 8000/head 100/eye  | 14  |
+| <img src="https://i.imgur.com/ybRgRzH.png" width="200" />  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
+| <img src="https://i.imgur.com/7VwDri7.png" width="200" />  | Large Worm  | Large worm that moves around in a circle and shoots little mouths up and down  | 80000  | 97  |
+| <img src="https://i.imgur.com/F7CRnrR.png" width="200" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
+| <img src="https://i.imgur.com/P7HYBRS.png" width="200" />  | BOSS: Zarikasu  | Four heads on the corners of the screen that shot lasers that bounce  | 50000/head | 20/head  |
 
 
 ### Fourth Stage: Ghoums
@@ -244,13 +244,13 @@ Tenth powerup: (Speed) Appears 86 seconds into the stage in the right border of 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src=" https://i.imgur.com/6ztmU0e.png "  width="200px" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
-| <img src=" https://i.imgur.com/tUHpV3v.png "  width="200px" />  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
-| <img src=" https://i.imgur.com/I7ZX33r.png "  width="200px" />  | Moving terrain  | --  | --  | --  |
-| <img src=" https://i.imgur.com/DFlm9rx.png "  width="200px" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
-| <img src=" https://i.imgur.com/4FJjDd5.png "  width="200px" />  | Mouth  | Mouth over the terrain that shooots 2 projectiles  | 400  | 2  |
-| <img src=" https://i.imgur.com/VNLWuHU.png "  width="200px" />  | Terrain-Grabber  | This enemy has the function of grabing the different parts of the map yo unite then and not letting you through, so you have to kill them in order to release the map and carry o. Its weak spot is the yellow ball  | 400  | 6  |
-| <img src=" https://i.imgur.com/QzHzEmz.png "  width="200px" />  | BOSS: Ghoums  | This boss is pretty weak in comparison with the other ones, but it compensates because has only one weak spot, and it's the head that is beneath the mechanical arm  | 300000  | 40  |
+| <img src="https://i.imgur.com/6ztmU0e.png" width="200" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| <img src="https://i.imgur.com/tUHpV3v.png" width="200" />  | Bouncer  | This little enemy moves by jumping  | 400  | 1  |
+| <img src="https://i.imgur.com/I7ZX33r.png" width="200" />  | Moving terrain  | --  | --  | --  |
+| <img src="https://i.imgur.com/DFlm9rx.png" width="200" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
+| <img src="https://i.imgur.com/4FJjDd5.png" width="200" />  | Mouth  | Mouth over the terrain that shooots 2 projectiles  | 400  | 2  |
+| <img src="https://i.imgur.com/VNLWuHU.png" width="200" />  | Terrain-Grabber  | This enemy has the function of grabing the different parts of the map yo unite then and not letting you through, so you have to kill them in order to release the map and carry o. Its weak spot is the yellow ball  | 400  | 6  |
+| <img src="https://i.imgur.com/QzHzEmz.png" width="200" />  | BOSS: Ghoums  | This boss is pretty weak in comparison with the other ones, but it compensates because has only one weak spot, and it's the head that is beneath the mechanical arm  | 300000  | 40  |
 
 ### Fifth Stage: Hidra
 
@@ -274,11 +274,11 @@ Eighth powerup: (Yellow) Appears 118 seconds into the stage in the right border 
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src=" https://i.imgur.com/kkVRZnE.png "  width="200px" />  | Red Balls | The red balls work as destructible terrain and if there are no ball touching the crystal the crystal will precipitate to the ground  | 100/ball  | 1 |
-| <img src=" https://i.imgur.com/xMGIBWe.png "  width="200px" />  | Explosive plant  | Explosives plant that exploud after being 0.5  second in the screen shooting projectiles  | 1000  | 2  |
-| <img src=" https://i.imgur.com/NKyUc2d.png "  width="200px" />  | Droplets  | Droplets that fall from the ceiling and if they fall into the “water” they explode into 6 projectiles.  | --  | --  |
-| <img src=" https://i.imgur.com/mVSc9sz.png "  width="200px" />  | BOSS: Hidra  | Aquatic serpent monster that shot creatures (Weak point 2nd ball of the head). It moves from right to left.  | 500000  | 78  |
-| <img src=" https://i.imgur.com/X1ov14f.png "  width="200px" /> | Creature shot by boss | This little creatures shots projectiles | 300 | 1 |
+| <img src="https://i.imgur.com/kkVRZnE.png" width="200" />  | Red Balls | The red balls work as destructible terrain and if there are no ball touching the crystal the crystal will precipitate to the ground  | 100/ball  | 1 |
+| <img src="https://i.imgur.com/xMGIBWe.png" width="200" />  | Explosive plant  | Explosives plant that exploud after being 0.5  second in the screen shooting projectiles  | 1000  | 2  |
+| <img src="https://i.imgur.com/NKyUc2d.png" width="200" />  | Droplets  | Droplets that fall from the ceiling and if they fall into the “water” they explode into 6 projectiles.  | --  | --  |
+| <img src="https://i.imgur.com/mVSc9sz.png" width="200" />  | BOSS: Hidra  | Aquatic serpent monster that shot creatures (Weak point 2nd ball of the head). It moves from right to left.  | 500000  | 78  |
+| <img src="https://i.imgur.com/X1ov14f.png" width="200" /> | Creature shot by boss | This little creatures shots projectiles | 300 | 1 |
 
 ### Sixth Stage: Darya
 
@@ -308,18 +308,18 @@ Eleventh power up: (Speed) Appears 78 seconds into the stage in the bottom of th
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src=" https://i.imgur.com/mZHYBRm.png "  width="200px" />  | Orange Bug  | Creature that stands in the terrain and when the player approaches makes a circumference pattern | 200  | 1  |
-| <img src=" https://i.imgur.com/r2MnzCa.png "  width="200px" />  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
-| <img src=" https://i.imgur.com/3118DDU.png "  width="200px" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
-| <img src=" https://i.imgur.com/C0mGjXu.png "  width="200px" />  | Egg Cluster  |  Structure that works like terrain and contains many Pink Eggs | 8000  | 9  |
-| <img src=" https://i.imgur.com/1P9veB0.png "  width="200px" />  | Pink Egg  | Egg that moves slowly and if not destroyed a creature emerges from it and attacks the player  | 400  | 1  |
-| <img src=" https://i.imgur.com/JvJm1bt.png "  width="200px" />  | Egg Creature  | Creature that emerges from the egg and attacks the player  | 400  | 1  |
-| <img src=" https://i.imgur.com/n7arBPe.png "  width="200px" />  | Green shrimp  | This monster moves in a sinusoidal pattern and shoots projectiles  | 200  | 1  |
-| <img src=" https://i.imgur.com/XiUn8op.png "  width="200px" />  | Moving Terrain  | --  | --  | --  |
-| <img src=" https://i.imgur.com/2uqZ72t.png "  width="200px" />  | Orange Alien | Orange alien that is only vulnerable when its head is visible  | 800  | 8  |
-| <img src=" https://i.imgur.com/7T5PUzx.png "  width="200px" />  | Alien Tenctacle  | Tentacle made of balls that blocks you path  | --  | --  |
-| <img src=" https://i.imgur.com/hCyWcgQ.png "  width="200px" />  | BOSS: Darya  | It shoots one projectile at a time from the side while other creatures attack you. Its weaknesses are the sides at first and then the center | 15000/horns 100000/whole boss  | 60/each side 336/center  |
-| <img src=" https://i.imgur.com/P4Og3z1.png "  width="200px" />  | Boss Helper  | This little creature attacks you while you are killing the boss  | 2000  | 1  |
+| <img src="https://i.imgur.com/mZHYBRm.png" width="200" />  | Orange Bug  | Creature that stands in the terrain and when the player approaches makes a circumference pattern | 200  | 1  |
+| <img src="https://i.imgur.com/r2MnzCa.png" width="200" />  | Flying Ball | Balls that appear form the right border of the screen and move in a adn-like pattern  | 100  | 1  |
+| <img src="https://i.imgur.com/3118DDU.png" width="200" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| <img src="https://i.imgur.com/C0mGjXu.png" width="200" />  | Egg Cluster  |  Structure that works like terrain and contains many Pink Eggs | 8000  | 9  |
+| <img src="https://i.imgur.com/1P9veB0.png" width="200" />  | Pink Egg  | Egg that moves slowly and if not destroyed a creature emerges from it and attacks the player  | 400  | 1  |
+| <img src="https://i.imgur.com/JvJm1bt.png" width="200" />  | Egg Creature  | Creature that emerges from the egg and attacks the player  | 400  | 1  |
+| <img src="https://i.imgur.com/n7arBPe.png" width="200" />  | Green shrimp  | This monster moves in a sinusoidal pattern and shoots projectiles  | 200  | 1  |
+| <img src="https://i.imgur.com/XiUn8op.png" width="200" />  | Moving Terrain  | --  | --  | --  |
+| <img src="https://i.imgur.com/2uqZ72t.png" width="200" />  | Orange Alien | Orange alien that is only vulnerable when its head is visible  | 800  | 8  |
+| <img src="https://i.imgur.com/7T5PUzx.png" width="200" />  | Alien Tenctacle  | Tentacle made of balls that blocks you path  | --  | --  |
+| <img src="https://i.imgur.com/hCyWcgQ.png" width="200" />  | BOSS: Darya  | It shoots one projectile at a time from the side while other creatures attack you. Its weaknesses are the sides at first and then the center | 15000/horns 100000/whole boss  | 60/each side 336/center  |
+| <img src="https://i.imgur.com/P4Og3z1.png" width="200" />  | Boss Helper  | This little creature attacks you while you are killing the boss  | 2000  | 1  |
 
 
 ### Seventh Stage: Bykhee
@@ -357,14 +357,14 @@ Twenty Second to Twenty Fifth power up: (Speed / Yellow / Reverse Speed / Speed)
 
 | Image | Name | Description | Score | Hit points |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <img src=" https://i.imgur.com/MKjRzFK.png "  width="200px" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
-| <img src=" https://i.imgur.com/OVwJHIo.png "  width="200px" />  | Flying mouth  | This monster only moves to the left part of the screen very fast  | 200  | 1  |
-| <img src=" https://i.imgur.com/Ja635Lo.png "  width="200px" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
-| <img src=" https://i.imgur.com/IghIxXj.png "  width="200px" />  | Ceiling Mouth  | Mouth in the ceiling that shoots 2 projectiles  | 400  | 2  |
-| <img src=" https://i.imgur.com/MBohQy9.png "  width="200px" />  | Indestrucible Ball  | Indestructible ball that moves around the screen  | --  | --  |
-| <img src=" https://i.imgur.com/hlLWAYy.png "  width="200px" />  | Big Cluster  |  Big creature that shoots auto-aimed projectiles from the back and can move the front tentacles that discover the weak point  | 10000  | 15  |
-| <img src=" https://i.imgur.com/Bc1spa7.png "  width="200px" />  | BOSS: Bykhee 1st phase  | This final Boss shoots a laser from its head that stays for 2 seconds, and from the arms, they point at you every 1.5 second and shoot a projectile | 500000  | 90  |
-| <img src=" https://i.imgur.com/5wH0X9F.png "  width="200px" />  | BOSS: Bykhee 2nd phase  | The creatures that emerge from the egg rotate through the screen and shoot horizontal projectiles  | 100000/Creature  | 250/1st  300/2nd 325/3rd 350/4th |
+| <img src="https://i.imgur.com/MKjRzFK.png" width="200" />  | Blue sentinel#2  | This enemy walks on terrain and shoots at you  | 800  | 2  |
+| <img src="https://i.imgur.com/OVwJHIo.png" width="200" />  | Flying mouth  | This monster only moves to the left part of the screen very fast  | 200  | 1  |
+| <img src="https://i.imgur.com/Ja635Lo.png" width="200" />  | Blue sentinel  | This creature falls from the sky and then walk on the creature  | 5000 | 2  |
+| <img src="https://i.imgur.com/IghIxXj.png" width="200" />  | Ceiling Mouth  | Mouth in the ceiling that shoots 2 projectiles  | 400  | 2  |
+| <img src="https://i.imgur.com/MBohQy9.png" width="200" />  | Indestrucible Ball  | Indestructible ball that moves around the screen  | --  | --  |
+| <img src="https://i.imgur.com/hlLWAYy.png" width="200" />  | Big Cluster  |  Big creature that shoots auto-aimed projectiles from the back and can move the front tentacles that discover the weak point  | 10000  | 15  |
+| <img src="https://i.imgur.com/Bc1spa7.png" width="200" />  | BOSS: Bykhee 1st phase  | This final Boss shoots a laser from its head that stays for 2 seconds, and from the arms, they point at you every 1.5 second and shoot a projectile | 500000  | 90  |
+| <img src="https://i.imgur.com/5wH0X9F.png" width="200" />  | BOSS: Bykhee 2nd phase  | The creatures that emerge from the egg rotate through the screen and shoot horizontal projectiles  | 100000/Creature  | 250/1st  300/2nd 325/3rd 350/4th |
 
 [Return to the Index](#index)
 
