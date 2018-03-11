@@ -100,7 +100,21 @@ If you want to play the 2 players mode, it works alternatively. First the first 
 
 # Analysis of each level
 
+Go to the following level:
 
+- [First Stage: Hostur](#first-stage-hostur)
+
+- [Second Stage: Rokusu](#second-stage-rokusu)
+
+- [Third Stage: Zarikasu](#third-stage-zarikasu)
+
+- [Fourth Stage: Ghoums](#fourth-stage-ghoums)
+
+- [Fifth Stage: Hidra](#fifth-stage-hidra)
+
+- [Sixh Stage: Darya](#sixth-stage-darya)
+
+- [Seventh Stage: Bykhee](#seventh-stage-bykhee)
 
 ### First Stage: Hostur
 
