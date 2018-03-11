@@ -66,12 +66,12 @@ I shall plague you forever.
 # Gameplay
 
 For the gameplay of this arcade scrolling shoot'em up, the main goal of this game is get through the seven levels and escape the body of the infected woman. To achieve this goal you have to pass seven levels and defeat a boss at the end of each level, each one more difficult than the last. At the end of the last boss, you exit the no longer infected body and your ship gets picked up.
-For each level you have to defeat as many enemies as possible, but it's not essentialy necessary, because your goal is to get to the end of the level, where you need to kill the boss in order to get to the next stage.
+For each level you have to defeat as many enemies as possible, but it is not essentialy necessary, because your goal is to get to the end of the level, where you need to kill the boss in order to get to the next stage.
 
-You die with one hit, but have multiple lifes. A special feature of this game is the use of the tentacles as you only proctection, because you can use them as your shield. They are invincible and block incoming projectiles, and because they follow te motion of the ship and you die really fast, they are indispensable to master and control.
+You die with one hit, but have multiple lifes. A special feature of this game is the use of the tentacles as your only proctection because you can use them as your shield. They are invincible and block incoming projectiles, and because they follow te motion of the ship and you die really fast, they are indispensable to master and control.
 
 
-When it comes to doing damage, you have different ways of doing so. One way of doing damage and the most basic one is the default projectile of your ship, which doesn't deal much damage.
+When it comes to doing damage, you have different ways of doing so. One way of doing damage and the most basic one is the default projectile of your ship, which only deal 1 hit points.
 
 <img src="https://i.imgur.com/ipI6VVn.gif" height="200" />
 
@@ -85,11 +85,11 @@ The next ways of doing damage are available once you get power-ups:
 
 <img src="https://i.imgur.com/rkXsFTA.gif" height="200" />  <img src="https://i.imgur.com/RAIIwgl.gif" height="200" />
 
-* The red one are the lasers, which makes your projectiles turn into lasers, and if you already have lasers and pick up another laser power-up, the lasers upgrade.
+* The red one are the lasers, which make your projectiles turn into lasers, and if you already have lasers and pick up another red power-up, the lasers upgrade.
 
 <img src="https://i.imgur.com/711MY0C.gif" height="200" />     <img src="https://i.imgur.com/mOMoiWP.gif" height="200" /> 
 
-* The last form of damage coming from a power-up is the shadow shells, which improve your tentacle on-hit damage and makes the projectiles that come out of the tentacles double and become dependant of the tentacles' angle, but restricted to 16 ways. If upgraded your on-hit damage becomes greater.
+* The last projectile upgrade coming from a power-up is the shadow shells, which improve your tentacle on-hit damage and makes the projectiles that come out of the tentacles double and become dependant of the tentacles' angle, but restricted to 16 ways. If upgraded your on-hit damage becomes greater.
 
 <img src="https://i.imgur.com/peoOHFT.gif" height="200" />  <img src="https://i.imgur.com/2QNRAta.gif" height="200" /> 
 
