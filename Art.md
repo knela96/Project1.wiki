@@ -71,32 +71,32 @@ In this game we have 7 different levels, a title screen and the credits.
 
 ## Stage one
 
-In the beginning of the level, you can see a machine droping out the spaceship. The level is divided in two parts separated by a "mini-boss" that blocks your way and you must defeat to go on. The map has a changing color background (blue-purple) and red and white "rocks" that define your path. Enemies are colored in a way that fits well with the backgroung. Finally, the boss of this stage is a dragon like creature that shots red bubbles that explode into blue-pink projectiles.
+In the beginning of the level, you can see a machine dropping out the spaceship. The level is divided in two parts separated by a "mini-boss" that blocks your way and you must defeat to continue. The map has a changing color background (blue-purple) and red and white "rocks" that define your path. Enemies are colored in a way that fits well with the backgroung. Finally, the boss of this stage is a dragon-like creature that shots red bubbles which explode into blue-pink projectiles.
 
 ## Stage two
 
-The second map is  a giant green and brown spaceship in a completely black space. Enemies appear arround the ship and are like parts of the bigest one. You have to destroy parts of the alien spaceship in order to get to its head, the second boss, that shoots lasers and charges towards you.
+The second map is  a giant green and brown creature in a completely black space. Enemies appear around the monster which are similar in style with the monster itself. You have to destroy parts of the alien in order to get to its head, the second boss, that shoots lasers and charges towards you.
 
 ## Stage three
 
-The third stage looks like a cave, with stalactites and stalagmites in its background. The walls of the cave are like volcanos (with eyes inserted on them) that let out projectiles and enemies. This map has also got different parts, this first one and a red raising terrain where the player have to defeat large snake enemies. The boss zone is a closed square where you fight four lizard heads that fire blue bouncing lasers.
+The third stage looks like a cave, with stalactites and stalagmites in its background. The walls of the cave are like volcanoes (with eyes inserted on them) that shoot projectiles and enemies. This map also has different parts, the one already expained and a red raising terrain where the player has to defeat large snake enemies. The boss zone is a closed square where you fight four turtle heads located at the corners of the screen which fire blue bouncing lasers.
 
 ## Stage four
 
-The fourth stage has a totally black background and the terrain is defined by human spines and espheres that change colors between blue, green and red. This stage adds bouncing rocks that block your way and destroy you when hit. There are also enemies that are like columns and the player must destroy them by shooting in their central gem to pass through. The boss is a "cyborg" with a mechanich hand that shoots purple projectiles and separates its head in order to damage it.
+The fourth stage has a totally black background and the terrain is defined by human spines and spheres that change colors between blue, green and red. This stage adds bouncing rocks that block your way and destroy you when hit. There are also enemies that resemble columns and the player must destroy them by shooting in their central gem to pass through. The boss is a "cyborg" with a mechanical hand that shoots purple projectiles. It separates its head from the body in order to be able to damage it, as it is the only weak spot.
 
 ## Stage five
 
-The fifth stage has a blue background and the walls are bones and meat. In this level there are red eyes blocking the way. Sometimes, the eyes are holding purple crystals that block the player. There is another part that are just stalagmites that drip white drops that damages. The next part is a white lake that splashes when the drops fall. The boss is a snake make of bones that comes out the lake and fires projectiles with a tadpole shape.
+The fifth stage has a blue background and the walls are bones and flesh. In this level there are red balls blocking the way. Sometimes, the balls are holding purple crystals that block the player. There is another part that is just stalagmites that drip white drops that damages the player if it hits. The next part is a white lake, where the little drops, once they touch the lake, explode into more droplets. The boss is a snake made of bones that comes out the lake and fires projectiles with a tadpole shape.
 
 ## Stage six
 
-The sixth stage background changes colors between red-green and blue-purple. The walls are like blue veins. The enemies are yellow flies, boxes that contains balls that look like brains. Then it comes a descending white terrain with skulls in it with enemies waves and moving platforms. When you arrive at the bottom of the level, you enter a "rooom" where the boss apears. It is like faced lungs that summons some little monsters that bounce arround and shoots red projectiles.
+The sixth stage background changes colors between red-green and blue-purple. The walls resemble blue veins. The enemies are yellow flies, clusters that contains eggs that opens into anenemy if not defeated. Then it comes a descending white terrain with skulls in its backround, enemy waves, and moving platforms. When you arrive at the bottom of the level, you enter a "room" where the boss appears. It is like a pair of lungs with a horned head on the top that summons little monsters that bounce arround and shoots red projectiles.
 
 ## Stage seven
 
 The seventh stage background is formed by white, red and yellow bones, some of them with color spheres like in stage four.
-In this phase, you face waves of fast yellow enemies that cover the whole screen and blue bubbles that fires two projectiles. Then you enter a robotic like corridor where you receive a lot of power ups. Finally, you arrive the last boss fight, that is like the demon Baphomet with skulls orbiting it and holding a blue gem. When the goat dies, the blue gem divides into four balls that bounce really fast and shoot.
+In this stage, you face waves of fast yellow enemies that cover the whole screen and blue bubbles that fire two projectiles. Then you enter a robotic-like corridor where you receive a lot of power ups. Finally, you arrive at the last boss fight, that resembles the demon Baphomet with skulls orbiting it and holding a blue egg. When the goat dies, the blue egg lets ot four enemies that bounce really fast and shoot horizontal projectiles.
 
 [Return to the Index](#index)
 
