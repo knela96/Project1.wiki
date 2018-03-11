@@ -1,3 +1,11 @@
+# Index
+- [Home](https://github.com/knela96/Project1/wiki)
+- [Art](https://github.com/knela96/Project1/wiki/Art)
+- [Audio](https://github.com/knela96/Project1/wiki/Audio)
+- [Design](https://github.com/knela96/Project1/wiki/Design)
+- [General Analysis](https://github.com/knela96/Project1/wiki/General-Analysis)
+- [UI](https://github.com/knela96/Project1/wiki/UI)
+
 ## Go to the following secttion:
 - [Menus](#menus)
 
@@ -44,6 +52,7 @@ At the end will appear a countdown screen to continue playing, from 9 to 0 retur
 
 <img src="https://github.com/knela96/Project1/blob/master/Screenshots/Countdown.png" width="40%">
 
+[Return to the Index](#index)
 
 # HUD Analysis
 
@@ -57,6 +66,10 @@ The right part is for Player 2, it has the same information as Player 1, number 
 
 And at the central part, appears the Top Score of the Ranking.
 
+[Return to the Index](#index)
+
 # Sprite sheets of all UI elements
 
 All UI Sprites can be found [here](https://github.com/knela96/Project1/tree/master/Sprites/UI)
+
+[Return to the Index](#index)
