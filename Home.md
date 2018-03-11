@@ -30,7 +30,7 @@ X-Multiply Full Gameplay [link](https://www.youtube.com/watch?v=bDFKSX90Ogo&feat
     - [Github](https://github.com/FBarnes99)
 - QA
   - Eneko Gabaldón
-    - [Github](https://github.com/Enekogab
+    - [Github](https://github.com/Enekogab)
 
 # Index
 - [Home](https://github.com/knela96/Project1/wiki)
