@@ -73,44 +73,44 @@ In this game we have 7 different levels, a title screen and the credits.
 
 In the beginning of the level, you can see a machine dropping out the spaceship. The level is divided in two parts separated by a "mini-boss" that blocks your way and you must defeat to continue. The map has a changing color background (blue-purple) and red and white "rocks" that define your path. Enemies are colored in a way that fits well with the backgroung. Finally, the boss of this stage is a dragon-like creature that shots red bubbles which explode into blue-pink projectiles.
 
-You can check the Tilemap file [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage1/Tilemap)
+You can check the Tilemap files [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage1/Tilemap)
 
 ## Stage two
 
 The second map is  a giant green and brown creature in a completely black space. Enemies appear around the monster which are similar in style with the monster itself. You have to destroy parts of the alien in order to get to its head, the second boss, that shoots lasers and charges towards you.
 
-You can check the Tilemap file [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage2/Tilemap)
+You can check the Tilemap files [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage2/Tilemap)
 
 ## Stage three
 
 The third stage looks like a cave, with stalactites and stalagmites in its background. The walls of the cave are like volcanoes (with eyes inserted on them) that shoot projectiles and enemies. This map also has different parts, the one already expained and a red raising terrain where the player has to defeat large snake enemies. The boss zone is a closed square where you fight four turtle heads located at the corners of the screen which fire blue bouncing lasers.
 
-You can check the Tilemap file [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage3/Tilemap)
+You can check the Tilemap files [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage3/Tilemap)
 
 ## Stage four
 
 The fourth stage has a totally black background and the terrain is defined by human spines and spheres that change colors between blue, green and red. This stage adds bouncing rocks that block your way and destroy you when hit. There are also enemies that resemble columns and the player must destroy them by shooting in their central gem to pass through. The boss is a "cyborg" with a mechanical hand that shoots purple projectiles. It separates its head from the body in order to be able to damage it, as it is the only weak spot.
 
-You can check the Tilemap file [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage4/Tilemap)
+You can check the Tilemap files [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage4/Tilemap)
 
 ## Stage five
 
 The fifth stage has a blue background and the walls are bones and flesh. In this level there are red balls blocking the way. Sometimes, the balls are holding purple crystals that block the player. There is another part that is just stalagmites that drip white drops that damages the player if it hits. The next part is a white lake, where the little drops, once they touch the lake, explode into more droplets. The boss is a snake made of bones that comes out the lake and fires projectiles with a tadpole shape.
 
-You can check the Tilemap file [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage5/Tilemap)
+You can check the Tilemap files [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage5/Tilemap)
 
 ## Stage six
 
 The sixth stage background changes colors between red-green and blue-purple. The walls resemble blue veins. The enemies are yellow flies, clusters that contains eggs that opens into anenemy if not defeated. Then it comes a descending white terrain with skulls in its backround, enemy waves, and moving platforms. When you arrive at the bottom of the level, you enter a "room" where the boss appears. It is like a pair of lungs with a horned head on the top that summons little monsters that bounce arround and shoots red projectiles.
 
-You can check the Tilemap file [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage6/Tilemap)
+You can check the Tilemap files [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage6/Tilemap)
 
 ## Stage seven
 
 The seventh stage background is formed by white, red and yellow bones, some of them with color spheres like in stage four.
 In this stage, you face waves of fast yellow enemies that cover the whole screen and blue bubbles that fire two projectiles. Then you enter a robotic-like corridor where you receive a lot of power ups. Finally, you arrive at the last boss fight, that resembles the demon Baphomet with skulls orbiting it and holding a blue egg. When the goat dies, the blue egg lets ot four enemies that bounce really fast and shoot horizontal projectiles.
 
-You can check the Tilemap file [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage7/Tilemap)
+You can check the Tilemap files [here](https://github.com/knela96/Project1/tree/master/Sprites/Stage7/Tilemap)
 
 [Return to the Index](#index)
 
